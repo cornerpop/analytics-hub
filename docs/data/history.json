@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-12-01",
+    "brands": {
+      "corner_pop": {
+        "followers": 8,
+        "views": 39,
+        "likes": 41,
+        "comments": 0
+      },
+      "cogito": {
+        "followers": 17,
+        "views": 101,
+        "likes": 51,
+        "comments": 2
+      },
+      "3_rivals": {
+        "followers": 10,
+        "views": 4494,
+        "likes": 109,
+        "comments": 0
+      }
+    }
+  }
+]

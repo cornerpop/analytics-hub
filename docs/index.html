@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="wordmark" id="homeBtn" type="button">
+        <span class="wordmark-dot"></span>
+        <span id="hubName">ANALYTICS HUB</span>
+      </button>
+
+      <div class="topbar-right">
+        <span id="lastUpdated" class="mono muted hide-sm">—</span>
+        <span id="modeBadge" class="status-pill">DEMO</span>
+        <button id="globalInboxBtn" class="ghost-btn" type="button">
+          Yorumlar <span id="globalInboxCount" class="mono count-chip">0</span>
+        </button>
+        <button id="themeToggle" class="icon-btn" type="button" title="Tema değiştir" aria-label="Tema değiştir">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- GÖRÜNÜM 1: MARKA VİTRİNİ -->
+    <section id="view-brands" class="view active">
+      <div class="summary-strip" id="summaryStrip"></div>
+
+      <div class="section-head">
+        <span class="eyebrow">MARKALAR</span>
+        <span class="mono muted" id="brandCountLabel">—</span>
+      </div>
+
+      <div class="brand-showcase" id="brandShowcase"></div>
+
+      <div class="section-head web-head">
+        <span class="eyebrow">WEB SİTELERİ</span>
+        <span class="mono muted">GA4 · Son 30 Gün</span>
+      </div>
+      <div class="web-strip" id="websitesList"></div>
+    </section>
+
+    <!-- GÖRÜNÜM 2: MARKA DETAYI -->
+    <section id="view-detail" class="view">
+      <div class="detail-nav">
+        <button id="backToBrands" class="back-btn" type="button">← Tüm Markalar</button>
+        <div id="brandSwitcher" class="brand-switcher"></div>
+      </div>
+
+      <div class="detail-hero" id="detailHero"></div>
+
+      <div class="platform-bar" id="detailPlatforms"></div>
+
+      <div class="detail-kpis" id="detailKpis"></div>
+
+      <div class="panel-block">
+        <div class="block-head">
+          <span class="eyebrow">BÜYÜME TRENDİ</span>
+          <div class="seg-group" id="chartMetricGroup">
+            <button class="seg active" data-metric="views" type="button">İzlenme</button>
+            <button class="seg" data-metric="followers" type="button">Takipçi</button>
+            <button class="seg" data-metric="likes" type="button">Beğeni</button>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="detailChart"></canvas>
+        </div>
+      </div>
+
+      <div class="detail-tabs">
+        <button class="dtab active" data-dtab="posts" type="button">İçerikler <span id="detailPostsCount" class="mono count-chip">0</span></button>
+        <button class="dtab" data-dtab="inbox" type="button">Yorumlar &amp; Hazır Cevaplar <span id="detailInboxCount" class="mono count-chip">0</span></button>
+        <button class="dtab" data-dtab="accounts" type="button">Hesap Durumu</button>
+      </div>
+
+      <div id="dtab-posts" class="dtab-panel active">
+        <div class="list-rows" id="detailPostsList"></div>
+      </div>
+
+      <div id="dtab-inbox" class="dtab-panel">
+        <div class="qr-strip" id="detailQuickReplies"></div>
+        <div class="inbox-toolbar">
+          <span class="eyebrow">SON YORUMLAR</span>
+          <label class="check-label">
+            <input type="checkbox" id="detailHideReplied" />
+            <span>Yanıtlananları gizle</span>
+          </label>
+        </div>
+        <div class="list-rows" id="detailInboxList"></div>
+      </div>
+
+      <div id="dtab-accounts" class="dtab-panel">
+        <div class="list-rows" id="detailAccountsList"></div>
+      </div>
+    </section>
+
+    <!-- GÖRÜNÜM 3: TÜM YORUMLAR (GLOBAL INBOX) -->
+    <section id="view-inbox" class="view">
+      <div class="detail-nav">
+        <button id="backFromInbox" class="back-btn" type="button">← Tüm Markalar</button>
+        <label class="check-label">
+          <input type="checkbox" id="globalHideReplied" />
+          <span>Yanıtlananları gizle</span>
+        </label>
+      </div>
+
+      <div class="detail-hero compact">
+        <div>
+          <span class="eyebrow">BİRLEŞİK GELEN KUTUSU</span>
+          <h1 class="detail-title">Tüm Yorumlar</h1>
+        </div>
+      </div>
+
+      <div class="qr-strip" id="globalQuickReplies"></div>
+      <div class="list-rows" id="globalInboxList"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

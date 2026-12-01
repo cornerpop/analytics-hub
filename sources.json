@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "hub_name": "Analytics Hub",
+    "timezone": "Europe/Istanbul",
+    "max_recent_posts": 10,
+    "max_comments_per_source": 15
+  },
+  "brands": [
+    {
+      "id": "corner_pop",
+      "name": "Corner Pop",
+      "color": "#ff5c7c",
+      "logo": "assets/logos/corner_pop.png",
+      "emoji": "🎯",
+      "description": "Görsel bulmaca ve kategori oyunları",
+      "accounts": [
+        {
+          "platform": "youtube",
+          "enabled": true,
+          "label": "Corner Pop YouTube",
+          "channel_id": "",
+          "handle": "@CornerPopGame",
+          "api_key_env": "YOUTUBE_API_KEY"
+        },
+        {
+          "platform": "instagram",
+          "enabled": true,
+          "label": "Corner Pop Instagram",
+          "ig_user_id_env": "CORNERPOP_IG_USER_ID",
+          "access_token_env": "CORNERPOP_IG_ACCESS_TOKEN",
+          "graph_version": "v21.0"
+        },
+        {
+          "platform": "tiktok",
+          "enabled": false,
+          "label": "Corner Pop TikTok",
+          "access_token_env": "CORNERPOP_TIKTOK_ACCESS_TOKEN"
+        }
+      ]
+    },
+    {
+      "id": "cogito",
+      "name": "Cogito",
+      "color": "#6c8cff",
+      "logo": "assets/logos/cogito.png",
+      "emoji": "🧠",
+      "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
+      "accounts": [
+        {
+          "platform": "youtube",
+          "enabled": true,
+          "label": "Cogito YouTube",
+          "channel_id": "",
+          "handle": "@cogito.asking",
+          "api_key_env": "YOUTUBE_API_KEY"
+        },
+        {
+          "platform": "instagram",
+          "enabled": true,
+          "label": "Cogito Instagram",
+          "ig_user_id_env": "COGITO_IG_USER_ID",
+          "access_token_env": "COGITO_IG_ACCESS_TOKEN",
+          "graph_version": "v21.0"
+        }
+      ]
+    },
+    {
+      "id": "3_rivals",
+      "name": "3 Rivals",
+      "color": "#22c55e",
+      "logo": "assets/logos/3_rivals.png",
+      "emoji": "🚦",
+      "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
+      "accounts": [
+        {
+          "platform": "youtube",
+          "enabled": true,
+          "label": "3 Rivals YouTube",
+          "channel_id": "",
+          "handle": "@3RivalsOfficial",
+          "api_key_env": "YOUTUBE_API_KEY"
+        },
+        {
+          "platform": "instagram",
+          "enabled": true,
+          "label": "3 Rivals Instagram",
+          "ig_user_id_env": "RIVALS3_IG_USER_ID",
+          "access_token_env": "RIVALS3_IG_ACCESS_TOKEN",
+          "graph_version": "v21.0"
+        },
+        {
+          "platform": "facebook",
+          "enabled": true,
+          "label": "3 Rivals Facebook",
+          "page_id_env": "RIVALS3_FB_PAGE_ID",
+          "access_token_env": "RIVALS3_FB_ACCESS_TOKEN",
+          "graph_version": "v21.0"
+        },
+        {
+          "platform": "tiktok",
+          "enabled": false,
+          "label": "3 Rivals TikTok",
+          "access_token_env": "RIVALS3_TIKTOK_ACCESS_TOKEN"
+        }
+      ]
+    }
+  ],
+  "websites": [
+    {
+      "id": "ornek_site",
+      "name": "Örnek Web Sitesi (GA4)",
+      "url": "https://example.com",
+      "enabled": false,
+      "provider": "ga4",
+      "property_id": "",
+      "credentials_env": "GA4_SERVICE_ACCOUNT_JSON"
+    }
+  ]
+}

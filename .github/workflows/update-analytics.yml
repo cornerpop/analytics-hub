@@ -1,0 +1,53 @@
+name: Update Analytics Hub
+
+on:
+  schedule:
+    # TR saatiyle her gün 09:00 ve 21:00 (UTC 06:00 ve 18:00)
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect analytics & comments
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CORNERPOP_IG_USER_ID: ${{ secrets.CORNERPOP_IG_USER_ID }}
+          CORNERPOP_IG_ACCESS_TOKEN: ${{ secrets.CORNERPOP_IG_ACCESS_TOKEN }}
+          CORNERPOP_TIKTOK_ACCESS_TOKEN: ${{ secrets.CORNERPOP_TIKTOK_ACCESS_TOKEN }}
+          COGITO_IG_USER_ID: ${{ secrets.COGITO_IG_USER_ID }}
+          COGITO_IG_ACCESS_TOKEN: ${{ secrets.COGITO_IG_ACCESS_TOKEN }}
+          RIVALS3_IG_USER_ID: ${{ secrets.RIVALS3_IG_USER_ID }}
+          RIVALS3_IG_ACCESS_TOKEN: ${{ secrets.RIVALS3_IG_ACCESS_TOKEN }}
+          RIVALS3_FB_PAGE_ID: ${{ secrets.RIVALS3_FB_PAGE_ID }}
+          RIVALS3_FB_ACCESS_TOKEN: ${{ secrets.RIVALS3_FB_ACCESS_TOKEN }}
+          RIVALS3_TIKTOK_ACCESS_TOKEN: ${{ secrets.RIVALS3_TIKTOK_ACCESS_TOKEN }}
+          GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
+        run: python3 collect.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "Analytics Hub Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/data/
+          if git diff --staged --quiet; then
+            echo "Veride değişiklik yok."
+          else
+            git commit -m "chore: update analytics data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi

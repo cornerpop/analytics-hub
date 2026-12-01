@@ -1,0 +1,32 @@
+[
+  {
+    "id": "thanks_en",
+    "brand": "all",
+    "title": "Kısa Teşekkür (EN)",
+    "text": "Thanks for watching! 🔥 Which one would you pick next?"
+  },
+  {
+    "id": "thanks_tr",
+    "brand": "all",
+    "title": "Kısa Teşekkür (TR)",
+    "text": "Yorumun için çok teşekkürler! 🙏 Bir sonraki bölümde ne görmek istersin?"
+  },
+  {
+    "id": "corner_pop_hint",
+    "brand": "corner_pop",
+    "title": "Corner Pop — Yeni Kategori Sor",
+    "text": "Nice catch! 🎯 Drop your category idea below and we might feature it next!"
+  },
+  {
+    "id": "cogito_reflect",
+    "brand": "cogito",
+    "title": "Cogito — Düşünce Paylaşımı",
+    "text": "Harika bir bakış açısı! 🧠 Bu konuyu bir sonraki videoda daha derin ele alalım."
+  },
+  {
+    "id": "rivals3_vote",
+    "brand": "3_rivals",
+    "title": "3 Rivals — Karşılaştırma İsteği",
+    "text": "Great pick! 🚦 Which 3 rivals should battle next? Comment below!"
+  }
+]
