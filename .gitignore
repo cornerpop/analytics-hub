@@ -1,4 +1,5 @@
 .env
+ga4_service_account.json
 .venv/
 __pycache__/
 *.pyc
