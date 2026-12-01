@@ -1,4 +1,3 @@
 requests>=2.31.0
 python-dotenv>=1.0.1
-# Web siteleri (Google Analytics 4) eklendiğinde aşağıdaki satırı açın:
-# google-analytics-data>=0.18.0
+google-auth==2.34.0
