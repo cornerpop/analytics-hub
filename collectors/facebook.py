@@ -136,9 +136,10 @@ def collect_facebook(account: dict, max_posts: int = 10, max_comments: int = 15)
             "recent_comments": recent_comments,
         }
     except Exception as exc:
+        msg = str(exc).split("?")[0] if "access_token=" in str(exc) else str(exc)
         return {
             "status": "error",
-            "message": str(exc),
+            "message": msg,
             "metrics": {},
             "recent_posts": [],
             "recent_comments": [],

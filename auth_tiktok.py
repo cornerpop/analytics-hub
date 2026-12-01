@@ -86,6 +86,8 @@ def authorize_account(acc: dict):
             pass
 
     server = http.server.HTTPServer(("127.0.0.1", 8766), Handler)
+    print("\nEğer yanlış tarayıcı/profil açılırsa bu linki doğru TikTok hesabının açık olduğu sekmeye yapıştır:")
+    print(auth_url + "\n")
     webbrowser.open(auth_url)
     server.handle_request()
     server.server_close()
