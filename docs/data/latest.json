@@ -12,9 +12,9 @@
       "emoji": "🎯",
       "description": "Görsel bulmaca ve kategori oyunları",
       "totals": {
-        "followers": 8,
+        "followers": 5,
         "views": 39,
-        "likes": 41,
+        "likes": 4,
         "comments": 0
       },
       "accounts": [
@@ -36,17 +36,11 @@
         {
           "platform": "instagram",
           "label": "Corner Pop Instagram",
-          "profile_name": "@cornerpopgame",
-          "profile_url": "https://www.instagram.com/cornerpopgame/",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 3,
-            "views": 0,
-            "likes": 37,
-            "comments": 0,
-            "posts_count": 11
-          }
+          "profile_name": "Corner Pop Instagram",
+          "profile_url": "",
+          "status": "skipped",
+          "message": "Missing env vars: CORNERPOP_IG_USER_ID / CORNERPOP_IG_ACCESS_TOKEN",
+          "metrics": {}
         },
         {
           "platform": "tiktok",
@@ -65,9 +59,9 @@
       "emoji": "🧠",
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
-        "followers": 17,
+        "followers": 0,
         "views": 101,
-        "likes": 51,
+        "likes": 9,
         "comments": 2
       },
       "accounts": [
@@ -89,17 +83,11 @@
         {
           "platform": "instagram",
           "label": "Cogito Instagram",
-          "profile_name": "@cogito.asking",
-          "profile_url": "https://www.instagram.com/cogito.asking/",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 17,
-            "views": 0,
-            "likes": 42,
-            "comments": 0,
-            "posts_count": 35
-          }
+          "profile_name": "Cogito Instagram",
+          "profile_url": "",
+          "status": "skipped",
+          "message": "Missing env vars: COGITO_IG_USER_ID / COGITO_IG_ACCESS_TOKEN",
+          "metrics": {}
         }
       ]
     },
@@ -111,9 +99,9 @@
       "emoji": "🚦",
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
-        "followers": 10,
+        "followers": 6,
         "views": 4494,
-        "likes": 109,
+        "likes": 73,
         "comments": 0
       },
       "accounts": [
@@ -135,32 +123,20 @@
         {
           "platform": "instagram",
           "label": "3 Rivals Instagram",
-          "profile_name": "@3rivals.official",
-          "profile_url": "https://www.instagram.com/3rivals.official/",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 4,
-            "views": 0,
-            "likes": 36,
-            "comments": 0,
-            "posts_count": 7
-          }
+          "profile_name": "3 Rivals Instagram",
+          "profile_url": "",
+          "status": "skipped",
+          "message": "Missing env vars: RIVALS3_IG_USER_ID / RIVALS3_IG_ACCESS_TOKEN",
+          "metrics": {}
         },
         {
           "platform": "facebook",
           "label": "3 Rivals Facebook",
-          "profile_name": "3 Rivals",
-          "profile_url": "https://www.facebook.com/1507436835776511",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 0,
-            "views": 0,
-            "likes": 0,
-            "comments": 0,
-            "posts_count": 8
-          }
+          "profile_name": "3 Rivals Facebook",
+          "profile_url": "",
+          "status": "skipped",
+          "message": "Missing env vars: RIVALS3_FB_PAGE_ID / RIVALS3_FB_ACCESS_TOKEN",
+          "metrics": {}
         },
         {
           "platform": "tiktok",
@@ -197,7 +173,7 @@
       "url": "https://www.youtube.com/watch?v=SxQS2De4i3g",
       "thumbnail": "https://i.ytimg.com/vi/SxQS2De4i3g/mqdefault.jpg",
       "published_at": "2026-12-01T15:20:37Z",
-      "views": 1282,
+      "views": 1275,
       "likes": 13,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -267,7 +243,7 @@
       "url": "https://www.youtube.com/watch?v=f3i-15n1mQ8",
       "thumbnail": "https://i.ytimg.com/vi/f3i-15n1mQ8/mqdefault.jpg",
       "published_at": "2026-11-30T07:40:15Z",
-      "views": 786,
+      "views": 783,
       "likes": 9,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -295,7 +271,7 @@
       "url": "https://www.youtube.com/watch?v=Qds8qrvk-Xg",
       "thumbnail": "https://i.ytimg.com/vi/Qds8qrvk-Xg/mqdefault.jpg",
       "published_at": "2026-12-01T09:16:25Z",
-      "views": 121,
+      "views": 122,
       "likes": 4,
       "comments": 0,
       "brand_id": "cogito",
@@ -309,7 +285,7 @@
       "url": "https://www.youtube.com/watch?v=azjSvXbNWoE",
       "thumbnail": "https://i.ytimg.com/vi/azjSvXbNWoE/mqdefault.jpg",
       "published_at": "2026-11-30T08:33:43Z",
-      "views": 115,
+      "views": 116,
       "likes": 5,
       "comments": 2,
       "brand_id": "cogito",

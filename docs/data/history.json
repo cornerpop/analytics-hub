@@ -3,21 +3,21 @@
     "date": "2026-12-01",
     "brands": {
       "corner_pop": {
-        "followers": 8,
+        "followers": 5,
         "views": 39,
-        "likes": 41,
+        "likes": 4,
         "comments": 0
       },
       "cogito": {
-        "followers": 17,
+        "followers": 0,
         "views": 101,
-        "likes": 51,
+        "likes": 9,
         "comments": 2
       },
       "3_rivals": {
-        "followers": 10,
+        "followers": 6,
         "views": 4494,
-        "likes": 109,
+        "likes": 73,
         "comments": 0
       }
     }
