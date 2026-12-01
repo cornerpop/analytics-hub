@@ -20,10 +20,10 @@ const PLATFORM_NAMES = {
   tiktok: "TikTok",
 };
 
-// Orijinal renkli platform logoları (metinsiz kullanım için)
+// Orijinal renkli platform logoları (global igGradGlobal ile çakışmasız)
 const PLATFORM_ICONS = {
   youtube: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="YouTube"><title>YouTube</title><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8z"/><path fill="#FFFFFF" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`,
-  instagram: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="Instagram"><title>Instagram</title><defs><linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEDA75"/><stop offset="30%" stop-color="#FA7E1E"/><stop offset="60%" stop-color="#D62976"/><stop offset="85%" stop-color="#962FBF"/><stop offset="100%" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#igGrad)"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#FFFFFF" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.2" fill="#FFFFFF"/></svg>`,
+  instagram: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="Instagram"><title>Instagram</title><rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#igGradGlobal)"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#FFFFFF" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.2" fill="#FFFFFF"/></svg>`,
   facebook: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="Facebook"><title>Facebook</title><circle cx="12" cy="12" r="11" fill="#1877F2"/><path fill="#FFFFFF" d="M15.3 12.8l.5-3.2h-3.1V7.5c0-.9.4-1.7 1.8-1.7H16V3.1s-1.3-.2-2.5-.2c-2.6 0-4.2 1.6-4.2 4.4v2.3H6.5v3.2h2.8V21h3.4v-8.2h2.6z"/></svg>`,
   tiktok: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="TikTok"><title>TikTok</title><path fill="#25F4EE" d="M16.1 5.4A4.3 4.3 0 0 1 15 2.6h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5V9.3a5.7 5.7 0 0 0-6.5 5.6 5.7 5.7 0 0 0 5.7 5.7 5.7 5.7 0 0 0 5.7-5.7V8.6a7.3 7.3 0 0 0 4.3 1.4V6.9s-1.9.1-3.2-1.5z"/><path fill="#FE2C55" d="M17.1 6.2A4.3 4.3 0 0 1 16 3.4h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5v-3.1a5.7 5.7 0 0 0-6.5 5.6 5.7 5.7 0 0 0 5.7 5.7 5.7 5.7 0 0 0 5.7-5.7V9.4a7.3 7.3 0 0 0 4.3 1.4V7.7s-1.9.1-3.2-1.5z"/><path fill="#FFFFFF" d="M16.6 5.8a4.3 4.3 0 0 1-1.1-2.8h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5V9.7a5.7 5.7 0 0 0-6.5 5.6A5.7 5.7 0 0 0 9.8 21a5.7 5.7 0 0 0 5.7-5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3s-1.9.1-3.2-1.5z"/></svg>`,
 };
@@ -208,7 +208,7 @@ function renderBrandShowcase() {
     tile.onclick = () => openBrand(tile.dataset.brand);
   });
 
-  // Web Siteleri
+  // Web Siteleri (Bugün / 7 Gün / 30 Gün + Top Sayfalar + Trafik Kaynakları)
   const sites = state.latest?.websites || [];
   const webBox = document.getElementById("websitesList");
   if (!sites.length) {
@@ -216,17 +216,93 @@ function renderBrandShowcase() {
   } else {
     webBox.innerHTML = sites
       .map((w) => {
-        const right =
-          w.status === "ok"
-            ? `<span class="mono"><strong>${fmt(w.metrics?.active_users_30d)}</strong> kullanıcı · <strong>${fmt(w.metrics?.pageviews_30d)}</strong> gör.</span>`
-            : `<span class="mono muted" style="font-size:0.78rem">GA4 anahtarı bekleniyor</span>`;
+        const m = w.metrics || {};
+        if (w.status !== "ok") {
+          return `
+            <div class="web-card">
+              <div class="web-card-head">
+                <a class="web-title" href="${esc(w.url || "#")}" target="_blank" rel="noopener">${esc(w.name)} ↗</a>
+                <span class="mono muted" style="font-size:0.78rem">${esc(w.message || "GA4 bekleniyor")}</span>
+              </div>
+            </div>`;
+        }
+
+        const avgSec = Number(m.avg_session_sec || 0);
+        const avgStr = avgSec >= 60 ? `${Math.floor(avgSec / 60)}dk ${avgSec % 60}sn` : `${avgSec}sn`;
+
+        const dailyVals = (m.daily_7d || []).map((d) => Number(d.users || 0));
+        let webSpark = "";
+        if (dailyVals.length >= 2) {
+          const min = Math.min(...dailyVals);
+          const max = Math.max(...dailyVals);
+          const span = max - min || 1;
+          const pts = dailyVals
+            .map((v, i) => `${((i / (dailyVals.length - 1)) * 68 + 2).toFixed(1)},${(21 - ((v - min) / span) * 17).toFixed(1)}`)
+            .join(" ");
+          webSpark = `<svg class="sparkline" viewBox="0 0 72 24" fill="none" aria-hidden="true"><polyline points="${pts}" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>`;
+        }
+
+        const pagesHtml = (m.top_pages || []).length
+          ? (m.top_pages || [])
+              .map(
+                (p) => `<div class="web-mini-row"><span class="web-mini-path" title="${esc(p.path)}">${esc(p.path)}</span><span class="mono muted">${fmt(p.views)}</span></div>`
+              )
+              .join("")
+          : `<div class="muted" style="font-size:0.8rem">Veri yok</div>`;
+
+        const sourcesHtml = (m.top_sources || []).length
+          ? (m.top_sources || [])
+              .map(
+                (s) => `<div class="web-mini-row"><span class="web-mini-path">${esc(s.source)}</span><span class="mono muted">${fmt(s.sessions)}</span></div>`
+              )
+              .join("")
+          : `<div class="muted" style="font-size:0.8rem">Veri yok</div>`;
+
         return `
           <div class="web-card">
-            <div>
-              <a href="${esc(w.url || "#")}" target="_blank" rel="noopener">${esc(w.name)} ↗</a>
-              <div class="mono muted" style="font-size:0.76rem;margin-top:2px">${esc(w.url || "")}</div>
+            <div class="web-card-head">
+              <div>
+                <a class="web-title" href="${esc(w.url || "#")}" target="_blank" rel="noopener">${esc(w.name)} ↗</a>
+                <div class="mono muted" style="font-size:0.74rem;margin-top:2px">Son 7 gün değişim</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px">
+                ${deltaBadgeHtml(m.delta_7d_pct ?? 0)}
+              </div>
             </div>
-            <div>${right}</div>
+
+            <div class="web-periods">
+              <div class="web-period-box highlight">
+                <div class="pk">Bugün</div>
+                <div class="pv">${fmt(m.today_users)}</div>
+                <div class="ps">${fmt(m.today_views)} gör.</div>
+              </div>
+              <div class="web-period-box">
+                <div class="pk">Son 7 Gün</div>
+                <div class="pv">${fmt(m.users_7d)}</div>
+                <div class="ps">${fmt(m.views_7d)} gör.</div>
+              </div>
+              <div class="web-period-box">
+                <div class="pk">Son 30 Gün</div>
+                <div class="pv">${fmt(m.active_users_30d)}</div>
+                <div class="ps">${fmt(m.pageviews_30d)} gör.</div>
+              </div>
+            </div>
+
+            <div class="web-meta-row">
+              <span>Etkileşim <strong>%${m.engagement_rate ?? 0}</strong> · Ort. Süre <strong>${avgStr}</strong></span>
+              ${webSpark}
+            </div>
+
+            <div class="web-lists">
+              <div>
+                <div class="web-sub-title">Popüler Sayfalar</div>
+                ${pagesHtml}
+              </div>
+              <div>
+                <div class="web-sub-title">Trafik Kaynakları</div>
+                ${sourcesHtml}
+              </div>
+            </div>
           </div>`;
       })
       .join("");
@@ -322,46 +398,46 @@ function renderBrandDetail() {
 }
 
 function renderDetailChart(brand) {
-  const ctx = document.getElementById("detailChart");
-  if (!ctx) return;
+  const wrap = document.getElementById("detailTrendBars");
+  if (!wrap) return;
 
-  const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-  const accent = isDark ? "#ff2e88" : "#e11d74";
-  const tickColor = isDark ? "#96949c" : "#65635d";
-  const gridColor = isDark ? "rgba(255,255,255,0.06)" : "rgba(17,17,17,0.06)";
+  const recent = state.history.slice(-10);
+  const points = recent.map((h) => ({
+    date: h.date.slice(5),
+    val: Number(h.brands?.[brand.id]?.[state.chartMetric] || 0),
+  }));
 
-  const labels = state.history.map((h) => h.date.slice(5));
-  const data = state.history.map((h) => Number(h.brands?.[brand.id]?.[state.chartMetric] || 0));
+  if (!points.length) {
+    wrap.innerHTML = `<div class="empty-state">Henüz tarihçe verisi oluşmadı.</div>`;
+    return;
+  }
 
-  if (state.chart) state.chart.destroy();
-  state.chart = new Chart(ctx, {
-    type: "line",
-    data: {
-      labels,
-      datasets: [
-        {
-          label: brand.name,
-          data,
-          borderColor: accent,
-          backgroundColor: accent + "22",
-          borderWidth: 2.5,
-          pointRadius: 3.5,
-          pointBackgroundColor: accent,
-          tension: 0.3,
-          fill: true,
-        },
-      ],
-    },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: { legend: { display: false } },
-      scales: {
-        x: { ticks: { color: tickColor, font: { family: "JetBrains Mono", size: 12 } }, grid: { display: false } },
-        y: { ticks: { color: tickColor, font: { family: "JetBrains Mono", size: 12 } }, grid: { color: gridColor } },
-      },
-    },
-  });
+  const maxVal = Math.max(...points.map((p) => p.val), 1);
+  const latestVal = points[points.length - 1].val;
+  const delta = calcBrandDeltaPct(brand.id, state.chartMetric);
+
+  const cols = points
+    .map((p, i) => {
+      const pct = Math.max(8, Math.round((p.val / maxVal) * 100));
+      const isLast = i === points.length - 1;
+      return `
+        <div class="tbar-col ${isLast ? "latest" : ""}">
+          <span class="tbar-val">${fmt(p.val)}</span>
+          <div class="tbar-track">
+            <div class="tbar-fill" style="height:${pct}%"></div>
+          </div>
+          <span class="tbar-date">${esc(p.date)}</span>
+        </div>`;
+    })
+    .join("");
+
+  wrap.innerHTML = `
+    <div class="trend-bars-head">
+      <span class="trend-big-val">${fmt(latestVal)}</span>
+      ${deltaBadgeHtml(delta)}
+    </div>
+    <div class="trend-bars-grid">${cols}</div>
+  `;
 }
 
 function renderDetailTabs(brand, scopedAccs) {
