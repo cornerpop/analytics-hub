@@ -3,7 +3,7 @@ const state = {
   history: [],
   inbox: [],
   quickReplies: [],
-  view: "brands", // "brands" | "detail" | "inbox"
+  view: "brands", // "brands" | "detail"
   selectedBrandId: null,
   selectedPlatform: "all",
   detailTab: "posts",
@@ -20,40 +20,13 @@ const PLATFORM_NAMES = {
   tiktok: "TikTok",
 };
 
+// Orijinal renkli platform logoları (metinsiz kullanım için)
 const PLATFORM_ICONS = {
-  youtube: `<svg class="plat-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`,
-  instagram: `<svg class="plat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>`,
-  facebook: `<svg class="plat-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>`,
-  tiktok: `<svg class="plat-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>`,
+  youtube: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="YouTube"><title>YouTube</title><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8z"/><path fill="#FFFFFF" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`,
+  instagram: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="Instagram"><title>Instagram</title><defs><linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEDA75"/><stop offset="30%" stop-color="#FA7E1E"/><stop offset="60%" stop-color="#D62976"/><stop offset="85%" stop-color="#962FBF"/><stop offset="100%" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#igGrad)"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#FFFFFF" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.2" fill="#FFFFFF"/></svg>`,
+  facebook: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="Facebook"><title>Facebook</title><circle cx="12" cy="12" r="11" fill="#1877F2"/><path fill="#FFFFFF" d="M15.3 12.8l.5-3.2h-3.1V7.5c0-.9.4-1.7 1.8-1.7H16V3.1s-1.3-.2-2.5-.2c-2.6 0-4.2 1.6-4.2 4.4v2.3H6.5v3.2h2.8V21h3.4v-8.2h2.6z"/></svg>`,
+  tiktok: `<svg class="plat-icon" viewBox="0 0 24 24" aria-label="TikTok"><title>TikTok</title><path fill="#25F4EE" d="M16.1 5.4A4.3 4.3 0 0 1 15 2.6h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5V9.3a5.7 5.7 0 0 0-6.5 5.6 5.7 5.7 0 0 0 5.7 5.7 5.7 5.7 0 0 0 5.7-5.7V8.6a7.3 7.3 0 0 0 4.3 1.4V6.9s-1.9.1-3.2-1.5z"/><path fill="#FE2C55" d="M17.1 6.2A4.3 4.3 0 0 1 16 3.4h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5v-3.1a5.7 5.7 0 0 0-6.5 5.6 5.7 5.7 0 0 0 5.7 5.7 5.7 5.7 0 0 0 5.7-5.7V9.4a7.3 7.3 0 0 0 4.3 1.4V7.7s-1.9.1-3.2-1.5z"/><path fill="#FFFFFF" d="M16.6 5.8a4.3 4.3 0 0 1-1.1-2.8h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5V9.7a5.7 5.7 0 0 0-6.5 5.6A5.7 5.7 0 0 0 9.8 21a5.7 5.7 0 0 0 5.7-5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3s-1.9.1-3.2-1.5z"/></svg>`,
 };
-
-function deltaBadgeHtml(pct) {
-  if (pct === null || Number.isNaN(pct)) {
-    return `<span class="delta-badge">0%</span>`;
-  }
-  const rounded = Math.abs(pct) < 0.05 ? 0 : Number(pct.toFixed(1));
-  if (rounded > 0) return `<span class="delta-badge up">+${rounded}%</span>`;
-  if (rounded < 0) return `<span class="delta-badge down">${rounded}%</span>`;
-  return `<span class="delta-badge">0%</span>`;
-}
-
-function calcBrandDeltaPct(brandId, metric = "views") {
-  if (!state.history || state.history.length < 2) return null;
-  const prev = Number(state.history[state.history.length - 2]?.brands?.[brandId]?.[metric] || 0);
-  const curr = Number(state.history[state.history.length - 1]?.brands?.[brandId]?.[metric] || 0);
-  if (prev === 0) return curr > 0 ? 100 : 0;
-  return ((curr - prev) / prev) * 100;
-}
-
-function calcTotalDeltaPct(metric) {
-  if (!state.history || state.history.length < 2) return null;
-  const sumAt = (snap) =>
-    Object.values(snap?.brands || {}).reduce((acc, b) => acc + Number(b?.[metric] || 0), 0);
-  const prev = sumAt(state.history[state.history.length - 2]);
-  const curr = sumAt(state.history[state.history.length - 1]);
-  if (prev === 0) return curr > 0 ? 100 : 0;
-  return ((curr - prev) / prev) * 100;
-}
 
 function fmt(n) {
   const num = Number(n || 0);
@@ -105,7 +78,6 @@ async function fetchJson(path, fallback) {
 }
 
 function getActiveAccounts(brand) {
-  // Sadece devre dışı bırakılmamış (aktif) platformları döndür
   return (brand.accounts || []).filter(
     (a) => !(a.status === "skipped" && String(a.message || "").includes("Devre dışı"))
   );
@@ -114,18 +86,31 @@ function getActiveAccounts(brand) {
 function avatarHtml(brand, size = "md") {
   const name = brand?.name || "?";
   const initial = esc(name.trim().charAt(0).toUpperCase());
-  const color = esc(brand?.color || "#111");
   if (brand?.logo) {
     return `<img class="brand-avatar ${size}" src="${esc(brand.logo)}" alt="${esc(name)}" loading="lazy" />`;
   }
-  return `<span class="brand-avatar ${size}" style="border-color:${color}">${initial}</span>`;
+  return `<span class="brand-avatar ${size}">${initial}</span>`;
 }
 
-function getBrandById(brandId) {
-  return (state.latest?.brands || []).find((b) => b.id === brandId);
+function deltaBadgeHtml(pct) {
+  if (pct === null || Number.isNaN(pct)) {
+    return `<span class="delta-badge">0%</span>`;
+  }
+  const rounded = Math.abs(pct) < 0.05 ? 0 : Number(pct.toFixed(1));
+  if (rounded > 0) return `<span class="delta-badge">+${rounded}%</span>`;
+  if (rounded < 0) return `<span class="delta-badge down">${rounded}%</span>`;
+  return `<span class="delta-badge">0%</span>`;
 }
 
-function buildSparkline(brandId, color) {
+function calcBrandDeltaPct(brandId, metric = "views") {
+  if (!state.history || state.history.length < 2) return null;
+  const prev = Number(state.history[state.history.length - 2]?.brands?.[brandId]?.[metric] || 0);
+  const curr = Number(state.history[state.history.length - 1]?.brands?.[brandId]?.[metric] || 0);
+  if (prev === 0) return curr > 0 ? 100 : 0;
+  return ((curr - prev) / prev) * 100;
+}
+
+function buildSparkline(brandId) {
   const vals = state.history.map((h) => Number(h.brands?.[brandId]?.views || 0));
   if (vals.length < 2) return "";
   const min = Math.min(...vals);
@@ -133,13 +118,13 @@ function buildSparkline(brandId, color) {
   const span = max - min || 1;
   const pts = vals
     .map((v, i) => {
-      const x = (i / (vals.length - 1)) * 60 + 2;
-      const y = 20 - ((v - min) / span) * 16;
+      const x = (i / (vals.length - 1)) * 68 + 2;
+      const y = 21 - ((v - min) / span) * 17;
       return `${x.toFixed(1)},${y.toFixed(1)}`;
     })
     .join(" ");
-  return `<svg class="sparkline" viewBox="0 0 64 22" fill="none" aria-hidden="true">
-    <polyline points="${pts}" stroke="${esc(color)}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  return `<svg class="sparkline" viewBox="0 0 72 24" fill="none" aria-hidden="true">
+    <polyline points="${pts}" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
   </svg>`;
 }
 
@@ -150,33 +135,9 @@ function setView(viewName) {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
-function updateGlobalInboxCount() {
-  const unread = state.inbox.filter((c) => !state.repliedIds.has(c.id)).length;
-  document.getElementById("globalInboxCount").textContent = unread;
-}
-
 /* ---------------- VIEW 1: BRAND SHOWCASE ---------------- */
 function renderBrandShowcase() {
   const brands = state.latest?.brands || [];
-  let totF = 0, totV = 0, totEng = 0;
-  brands.forEach((b) => {
-    totF += Number(b.totals?.followers || 0);
-    totV += Number(b.totals?.views || 0);
-    totEng += Number(b.totals?.likes || 0) + Number(b.totals?.comments || 0);
-  });
-  const unread = state.inbox.filter((c) => !state.repliedIds.has(c.id)).length;
-
-  const fDelta = calcTotalDeltaPct("followers");
-  const vDelta = calcTotalDeltaPct("views");
-  const lDelta = calcTotalDeltaPct("likes");
-
-  document.getElementById("summaryStrip").innerHTML = `
-    <div class="summary-cell"><div class="label">Toplam Takipçi</div><div class="val">${fmt(totF)}</div><div class="summary-delta">${deltaBadgeHtml(fDelta)}</div></div>
-    <div class="summary-cell"><div class="label">Toplam İzlenme</div><div class="val">${fmt(totV)}</div><div class="summary-delta">${deltaBadgeHtml(vDelta)}</div></div>
-    <div class="summary-cell"><div class="label">Etkileşim</div><div class="val">${fmt(totEng)}</div><div class="summary-delta">${deltaBadgeHtml(lDelta)}</div></div>
-    <div class="summary-cell"><div class="label">Bekleyen Yorum</div><div class="val">${unread}</div><div class="summary-delta"><span class="delta-badge">Inbox</span></div></div>
-  `;
-
   document.getElementById("brandCountLabel").textContent = `${brands.length} AKTİF MARKA`;
 
   const container = document.getElementById("brandShowcase");
@@ -184,27 +145,32 @@ function renderBrandShowcase() {
     .map((b) => {
       const activeAccs = getActiveAccounts(b);
       const brandDelta = calcBrandDeltaPct(b.id, "views");
+      const unreadComments = state.inbox.filter(
+        (c) => c.brand_id === b.id && !state.repliedIds.has(c.id)
+      ).length;
 
       const platBoxes = activeAccs
         .map((a) => {
           const icon = PLATFORM_ICONS[a.platform] || "";
-          const pname = PLATFORM_NAMES[a.platform] || a.platform;
-          const followers = a.status === "ok" ? fmt(a.metrics?.followers) : "—";
-          const views = a.status === "ok" ? fmt(a.metrics?.views) : "—";
+          const isOk = a.status === "ok";
+          const followers = isOk ? fmt(a.metrics?.followers) : "—";
+          // Instagram'da izlenme izni yoksa beğeni göster, varsa izlenme göster
+          const viewsVal = Number(a.metrics?.views || 0);
+          const likesVal = Number(a.metrics?.likes || 0);
+          const secondLabel = a.platform === "instagram" && viewsVal === 0 && likesVal > 0 ? "Beğeni" : "İzlenme";
+          const secondVal = isOk ? fmt(secondLabel === "Beğeni" ? likesVal : viewsVal) : "—";
+
           return `
             <div class="plat-stat-box">
-              <div class="plat-stat-head">
-                ${icon}
-                <span>${esc(pname)}</span>
-              </div>
+              <div class="plat-stat-head">${icon}</div>
               <div class="plat-stat-pair">
                 <div>
                   <div class="k">Takipçi</div>
                   <div class="v">${followers}</div>
                 </div>
                 <div>
-                  <div class="k">İzlenme</div>
-                  <div class="v">${views}</div>
+                  <div class="k">${secondLabel}</div>
+                  <div class="v">${secondVal}</div>
                 </div>
               </div>
             </div>`;
@@ -231,8 +197,8 @@ function renderBrandShowcase() {
           </div>
 
           <div class="tile-footer">
-            <span class="mono muted" style="font-size:0.72rem">${activeAccs.length} aktif platform</span>
-            ${buildSparkline(b.id, "var(--accent)")}
+            <span class="tile-comments-pill">Yorumlar <strong>${unreadComments}</strong></span>
+            ${buildSparkline(b.id)}
           </div>
         </button>`;
     })
@@ -252,13 +218,13 @@ function renderBrandShowcase() {
       .map((w) => {
         const right =
           w.status === "ok"
-            ? `<span class="mono">${fmt(w.metrics?.active_users_30d)} kullanıcı · ${fmt(w.metrics?.pageviews_30d)} gör.</span>`
-            : `<span class="mono muted">Bağlanmaya hazır (sources.json)</span>`;
+            ? `<span class="mono"><strong>${fmt(w.metrics?.active_users_30d)}</strong> kullanıcı · <strong>${fmt(w.metrics?.pageviews_30d)}</strong> gör.</span>`
+            : `<span class="mono muted" style="font-size:0.78rem">GA4 anahtarı bekleniyor</span>`;
         return `
           <div class="web-card">
             <div>
-              <a href="${esc(w.url || "#")}" target="_blank" rel="noopener">${esc(w.name)}</a>
-              <div class="mono muted" style="font-size:0.74rem">${esc(w.url || "")}</div>
+              <a href="${esc(w.url || "#")}" target="_blank" rel="noopener">${esc(w.name)} ↗</a>
+              <div class="mono muted" style="font-size:0.76rem;margin-top:2px">${esc(w.url || "")}</div>
             </div>
             <div>${right}</div>
           </div>`;
@@ -268,10 +234,10 @@ function renderBrandShowcase() {
 }
 
 /* ---------------- VIEW 2: BRAND DETAIL ---------------- */
-function openBrand(brandId) {
+function openBrand(brandId, initialTab = "posts") {
   state.selectedBrandId = brandId;
   state.selectedPlatform = "all";
-  state.detailTab = "posts";
+  state.detailTab = initialTab;
   setView("detail");
   renderBrandDetail();
 }
@@ -284,7 +250,6 @@ function renderBrandDetail() {
   const brand = getSelectedBrand();
   if (!brand) return;
 
-  // Üst marka değiştirici
   const switcher = document.getElementById("brandSwitcher");
   switcher.innerHTML = (state.latest?.brands || [])
     .map(
@@ -296,20 +261,19 @@ function renderBrandDetail() {
     btn.onclick = () => openBrand(btn.dataset.id);
   });
 
-  // Başlık
   const activeAccs = getActiveAccounts(brand);
   document.getElementById("detailHero").innerHTML = `
     <div>
       <span class="eyebrow">MARKA DETAYI</span>
-      <div class="detail-title-row" style="margin-top:8px">
+      <div class="detail-title-row" style="margin-top:10px">
         ${avatarHtml(brand, "lg")}
-        <h1 class="detail-title" style="margin-top:0">${esc(brand.name)}</h1>
+        <h1 class="detail-title">${esc(brand.name)}</h1>
       </div>
     </div>
     <div class="mono muted">${activeAccs.length} aktif platform</div>
   `;
 
-  // Dinamik Platform Barı (SADECE bu markanın aktif platformları!)
+  // SADECE bu markanın aktif platformları (renkli ikonlarla)
   const platBar = document.getElementById("detailPlatforms");
   const platforms = activeAccs.map((a) => a.platform);
   if (state.selectedPlatform !== "all" && !platforms.includes(state.selectedPlatform)) {
@@ -322,7 +286,7 @@ function renderBrandDetail() {
       : []),
     ...platforms.map(
       (p) =>
-        `<button class="plat-tab ${state.selectedPlatform === p ? "active" : ""}" data-plat="${esc(p)}" type="button">${esc(PLATFORM_NAMES[p] || p)}</button>`
+        `<button class="plat-tab ${state.selectedPlatform === p ? "active" : ""}" data-plat="${esc(p)}" type="button" title="${esc(PLATFORM_NAMES[p] || p)}">${PLATFORM_ICONS[p] || esc(p)}</button>`
     ),
   ];
   platBar.innerHTML = platBtns.join("");
@@ -333,7 +297,6 @@ function renderBrandDetail() {
     };
   });
 
-  // KPIs
   const scopedAccs = activeAccs.filter(
     (a) => state.selectedPlatform === "all" || a.platform === state.selectedPlatform
   );
@@ -363,7 +326,8 @@ function renderDetailChart(brand) {
   if (!ctx) return;
 
   const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-  const tickColor = isDark ? "#8b8982" : "#6c6a64";
+  const accent = isDark ? "#ff2e88" : "#e11d74";
+  const tickColor = isDark ? "#96949c" : "#65635d";
   const gridColor = isDark ? "rgba(255,255,255,0.06)" : "rgba(17,17,17,0.06)";
 
   const labels = state.history.map((h) => h.date.slice(5));
@@ -378,10 +342,11 @@ function renderDetailChart(brand) {
         {
           label: brand.name,
           data,
-          borderColor: brand.color || (isDark ? "#f2f1ec" : "#111111"),
-          backgroundColor: (brand.color || "#111111") + "14",
-          borderWidth: 2,
-          pointRadius: 2.5,
+          borderColor: accent,
+          backgroundColor: accent + "22",
+          borderWidth: 2.5,
+          pointRadius: 3.5,
+          pointBackgroundColor: accent,
           tension: 0.3,
           fill: true,
         },
@@ -392,15 +357,14 @@ function renderDetailChart(brand) {
       maintainAspectRatio: false,
       plugins: { legend: { display: false } },
       scales: {
-        x: { ticks: { color: tickColor, font: { family: "JetBrains Mono", size: 11 } }, grid: { display: false } },
-        y: { ticks: { color: tickColor, font: { family: "JetBrains Mono", size: 11 } }, grid: { color: gridColor } },
+        x: { ticks: { color: tickColor, font: { family: "JetBrains Mono", size: 12 } }, grid: { display: false } },
+        y: { ticks: { color: tickColor, font: { family: "JetBrains Mono", size: 12 } }, grid: { color: gridColor } },
       },
     },
   });
 }
 
 function renderDetailTabs(brand, scopedAccs) {
-  // Sekme durumları
   document.querySelectorAll(".dtab").forEach((t) => {
     t.classList.toggle("active", t.dataset.dtab === state.detailTab);
   });
@@ -424,7 +388,7 @@ function renderDetailTabs(brand, scopedAccs) {
             <div>
               <a class="row-title" href="${esc(p.url || "#")}" target="_blank" rel="noopener">${esc(p.title)}</a>
               <div class="row-meta">
-                <span class="plat-chip">${esc(PLATFORM_NAMES[p.platform] || p.platform)}</span>
+                ${PLATFORM_ICONS[p.platform] || ""}
                 <span class="mono">${fmtDate(p.published_at)}</span>
               </div>
             </div>
@@ -463,7 +427,7 @@ function renderDetailTabs(brand, scopedAccs) {
           <div>
             ${labelHtml}
             <div class="row-meta">
-              <span class="plat-chip">${esc(PLATFORM_NAMES[a.platform] || a.platform)}</span>
+              ${PLATFORM_ICONS[a.platform] || ""}
               <span class="mono ${stCls}">${esc(a.status.toUpperCase())}</span>
               ${a.message ? `<span>· ${esc(a.message)}</span>` : ""}
             </div>
@@ -518,14 +482,12 @@ function renderCommentsList(containerId, items, fallbackBrandId) {
         <div class="comment-row ${done ? "replied" : ""}">
           <div class="comment-top">
             <div class="row-meta" style="margin-top:0">
-              ${avatarHtml(getBrandById(c.brand_id) || { name: c.brand_name, color: c.brand_color }, "xs")}
+              ${PLATFORM_ICONS[c.platform] || ""}
               <strong style="color:var(--ink)">${esc(c.author)}</strong>
-              <span class="plat-chip">${esc(c.brand_name)}</span>
-              <span class="plat-chip">${esc(PLATFORM_NAMES[c.platform] || c.platform)}</span>
             </div>
-            <span class="mono muted" style="font-size:0.74rem">${fmtDate(c.published_at)}</span>
+            <span class="mono muted" style="font-size:0.78rem">${fmtDate(c.published_at)}</span>
           </div>
-          <div class="muted" style="font-size:0.78rem;margin-top:4px">${esc(c.post_title)}</div>
+          <div class="muted" style="font-size:0.84rem;margin-top:4px">${esc(c.post_title)}</div>
           <div class="comment-body">${esc(c.text)}</div>
           <div class="comment-actions">
             <button class="action-btn copy-btn" data-text="${esc(reply)}" type="button">Hazır Cevabı Kopyala</button>
@@ -543,31 +505,24 @@ function renderCommentsList(containerId, items, fallbackBrandId) {
       if (state.repliedIds.has(id)) state.repliedIds.delete(id);
       else state.repliedIds.add(id);
       localStorage.setItem("ah_replied_ids", JSON.stringify([...state.repliedIds]));
-      updateGlobalInboxCount();
       if (state.view === "detail") renderBrandDetail();
-      else if (state.view === "inbox") renderGlobalInbox();
       else renderBrandShowcase();
     };
   });
 }
 
-/* ---------------- VIEW 3: GLOBAL INBOX ---------------- */
-function renderGlobalInbox() {
-  renderQuickReplyStrip("globalQuickReplies", null);
-  renderCommentsList("globalInboxList", state.inbox, null);
-}
-
 /* ---------------- THEME & EVENTS ---------------- */
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
-  localStorage.setItem("ah_theme", theme);
+  localStorage.setItem("ah_theme_v2", theme);
   if (state.view === "detail" && getSelectedBrand()) {
     renderDetailChart(getSelectedBrand());
   }
 }
 
 function bindEvents() {
-  const savedTheme = localStorage.getItem("ah_theme") || "light";
+  // Açılışta varsayılan doğrudan koyu ekran
+  const savedTheme = localStorage.getItem("ah_theme_v2") || "dark";
   applyTheme(savedTheme);
 
   document.getElementById("themeToggle").onclick = () => {
@@ -583,16 +538,6 @@ function bindEvents() {
   document.getElementById("backToBrands").onclick = () => {
     setView("brands");
     renderBrandShowcase();
-  };
-
-  document.getElementById("backFromInbox").onclick = () => {
-    setView("brands");
-    renderBrandShowcase();
-  };
-
-  document.getElementById("globalInboxBtn").onclick = () => {
-    setView("inbox");
-    renderGlobalInbox();
   };
 
   document.querySelectorAll(".dtab").forEach((btn) => {
@@ -611,16 +556,10 @@ function bindEvents() {
     };
   });
 
-  const syncHide = (checked) => {
-    state.hideReplied = checked;
-    document.getElementById("detailHideReplied").checked = checked;
-    document.getElementById("globalHideReplied").checked = checked;
-    if (state.view === "detail") renderBrandDetail();
-    if (state.view === "inbox") renderGlobalInbox();
+  document.getElementById("detailHideReplied").onchange = (e) => {
+    state.hideReplied = e.target.checked;
+    renderBrandDetail();
   };
-
-  document.getElementById("detailHideReplied").onchange = (e) => syncHide(e.target.checked);
-  document.getElementById("globalHideReplied").onchange = (e) => syncHide(e.target.checked);
 }
 
 async function init() {
@@ -645,11 +584,6 @@ async function init() {
   document.getElementById("hubName").textContent = (latest.hub_name || "ANALYTICS HUB").toUpperCase();
   document.getElementById("lastUpdated").textContent = fmtDate(latest.generated_at);
 
-  const badge = document.getElementById("modeBadge");
-  badge.textContent = latest.mode === "live" ? "CANLI" : "DEMO";
-  badge.classList.toggle("live", latest.mode === "live");
-
-  updateGlobalInboxCount();
   renderBrandShowcase();
 }
 

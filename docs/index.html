@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="light">
+<html lang="tr" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,10 +20,6 @@
 
       <div class="topbar-right">
         <span id="lastUpdated" class="mono muted hide-sm">—</span>
-        <span id="modeBadge" class="status-pill">DEMO</span>
-        <button id="globalInboxBtn" class="ghost-btn" type="button">
-          Yorumlar <span id="globalInboxCount" class="mono count-chip">0</span>
-        </button>
         <button id="themeToggle" class="icon-btn" type="button" title="Tema değiştir" aria-label="Tema değiştir">◐</button>
       </div>
     </div>
@@ -32,8 +28,6 @@
   <main class="shell">
     <!-- GÖRÜNÜM 1: MARKA VİTRİNİ -->
     <section id="view-brands" class="view active">
-      <div class="summary-strip" id="summaryStrip"></div>
-
       <div class="section-head">
         <span class="eyebrow">MARKALAR</span>
         <span class="mono muted" id="brandCountLabel">—</span>
@@ -100,27 +94,6 @@
       <div id="dtab-accounts" class="dtab-panel">
         <div class="list-rows" id="detailAccountsList"></div>
       </div>
-    </section>
-
-    <!-- GÖRÜNÜM 3: TÜM YORUMLAR (GLOBAL INBOX) -->
-    <section id="view-inbox" class="view">
-      <div class="detail-nav">
-        <button id="backFromInbox" class="back-btn" type="button">← Tüm Markalar</button>
-        <label class="check-label">
-          <input type="checkbox" id="globalHideReplied" />
-          <span>Yanıtlananları gizle</span>
-        </label>
-      </div>
-
-      <div class="detail-hero compact">
-        <div>
-          <span class="eyebrow">BİRLEŞİK GELEN KUTUSU</span>
-          <h1 class="detail-title">Tüm Yorumlar</h1>
-        </div>
-      </div>
-
-      <div class="qr-strip" id="globalQuickReplies"></div>
-      <div class="list-rows" id="globalInboxList"></div>
     </section>
   </main>
 
