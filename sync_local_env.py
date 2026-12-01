@@ -49,6 +49,12 @@ def main():
             synced.append(f"{prefix}:Instagram")
 
         tt = cfg.get("tiktok", {})
+        if tt.get("client_key") and "YOUR_" not in str(tt["client_key"]):
+            env[f"{prefix}_TIKTOK_CLIENT_KEY"] = str(tt["client_key"]).strip()
+        if tt.get("client_secret") and "YOUR_" not in str(tt["client_secret"]):
+            env[f"{prefix}_TIKTOK_CLIENT_SECRET"] = str(tt["client_secret"]).strip()
+        if tt.get("refresh_token") and "YOUR_" not in str(tt["refresh_token"]):
+            env[f"{prefix}_TIKTOK_REFRESH_TOKEN"] = str(tt["refresh_token"]).strip()
         if tt.get("access_token") and "YOUR_" not in str(tt["access_token"]):
             env[f"{prefix}_TIKTOK_ACCESS_TOKEN"] = str(tt["access_token"]).strip()
             synced.append(f"{prefix}:TikTok")

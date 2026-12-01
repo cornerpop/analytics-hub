@@ -1,24 +1,48 @@
-"""TikTok Display API v2 collector (requires user.info.stats and video.list scopes)."""
+"""TikTok Display API v2 collector with automatic refresh_token renewal."""
 
 import os
 import requests
 
 
-def collect_tiktok(account: dict, max_posts: int = 10, max_comments: int = 15) -> dict:
-    token_env = account.get("access_token_env", "")
-    token = os.environ.get(token_env, "").strip()
-    if not token:
-        return {
-            "status": "skipped",
-            "message": f"Missing env var: {token_env}",
-            "metrics": {},
-            "recent_posts": [],
-            "recent_comments": [],
-        }
+def _refresh_access_token(client_key: str, client_secret: str, refresh_token: str) -> str:
+    resp = requests.post(
+        "https://open.tiktokapis.com/v2/oauth/token/",
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        data={
+            "client_key": client_key,
+            "client_secret": client_secret,
+            "grant_type": "refresh_token",
+            "refresh_token": refresh_token,
+        },
+        timeout=20,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    if data.get("access_token"):
+        return data["access_token"]
+    raise RuntimeError(f"TikTok token refresh failed: {data}")
 
-    headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+
+def collect_tiktok(account: dict, max_posts: int = 10, max_comments: int = 15) -> dict:
+    ck = os.environ.get(account.get("client_key_env", ""), "").strip()
+    cs = os.environ.get(account.get("client_secret_env", ""), "").strip()
+    rt = os.environ.get(account.get("refresh_token_env", ""), "").strip()
+    token = os.environ.get(account.get("access_token_env", ""), "").strip()
 
     try:
+        if ck and cs and rt:
+            token = _refresh_access_token(ck, cs, rt)
+        elif not token:
+            return {
+                "status": "skipped",
+                "message": "TikTok kimlik bilgileri eksik (.env / Secrets)",
+                "metrics": {},
+                "recent_posts": [],
+                "recent_comments": [],
+            }
+
+        headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+
         u_resp = requests.get(
             "https://open.tiktokapis.com/v2/user/info/",
             params={"fields": "display_name,profile_deep_link,follower_count,likes_count,video_count"},
@@ -77,7 +101,7 @@ def collect_tiktok(account: dict, max_posts: int = 10, max_comments: int = 15) -
     except Exception as exc:
         return {
             "status": "error",
-            "message": f"TikTok API (requires user.info.stats / video.list scopes): {exc}",
+            "message": str(exc),
             "metrics": {},
             "recent_posts": [],
             "recent_comments": [],

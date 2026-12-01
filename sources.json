@@ -32,8 +32,11 @@
         },
         {
           "platform": "tiktok",
-          "enabled": false,
+          "enabled": true,
           "label": "Corner Pop TikTok",
+          "client_key_env": "CORNERPOP_TIKTOK_CLIENT_KEY",
+          "client_secret_env": "CORNERPOP_TIKTOK_CLIENT_SECRET",
+          "refresh_token_env": "CORNERPOP_TIKTOK_REFRESH_TOKEN",
           "access_token_env": "CORNERPOP_TIKTOK_ACCESS_TOKEN"
         }
       ]
@@ -98,8 +101,11 @@
         },
         {
           "platform": "tiktok",
-          "enabled": false,
+          "enabled": true,
           "label": "3 Rivals TikTok",
+          "client_key_env": "RIVALS3_TIKTOK_CLIENT_KEY",
+          "client_secret_env": "RIVALS3_TIKTOK_CLIENT_SECRET",
+          "refresh_token_env": "RIVALS3_TIKTOK_REFRESH_TOKEN",
           "access_token_env": "RIVALS3_TIKTOK_ACCESS_TOKEN"
         }
       ]
