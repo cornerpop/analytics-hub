@@ -2,8 +2,8 @@ name: Update Analytics Hub
 
 on:
   schedule:
-    # TR saatiyle her gün 09:00 ve 21:00 (UTC 06:00 ve 18:00)
-    - cron: "0 6,18 * * *"
+    # Her saat başı otomatik güncelleme
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
