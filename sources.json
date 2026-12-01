@@ -107,9 +107,18 @@
   ],
   "websites": [
     {
-      "id": "ornek_site",
-      "name": "Örnek Web Sitesi (GA4)",
-      "url": "https://example.com",
+      "id": "personal_site",
+      "name": "Kişisel Web Sitesi",
+      "url": "https://",
+      "enabled": false,
+      "provider": "ga4",
+      "property_id": "",
+      "credentials_env": "GA4_SERVICE_ACCOUNT_JSON"
+    },
+    {
+      "id": "noahs_cryptos",
+      "name": "Noah's Cryptos",
+      "url": "https://",
       "enabled": false,
       "provider": "ga4",
       "property_id": "",

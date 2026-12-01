@@ -20,6 +20,41 @@ const PLATFORM_NAMES = {
   tiktok: "TikTok",
 };
 
+const PLATFORM_ICONS = {
+  youtube: `<svg class="plat-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`,
+  instagram: `<svg class="plat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>`,
+  facebook: `<svg class="plat-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>`,
+  tiktok: `<svg class="plat-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>`,
+};
+
+function deltaBadgeHtml(pct) {
+  if (pct === null || Number.isNaN(pct)) {
+    return `<span class="delta-badge">0%</span>`;
+  }
+  const rounded = Math.abs(pct) < 0.05 ? 0 : Number(pct.toFixed(1));
+  if (rounded > 0) return `<span class="delta-badge up">+${rounded}%</span>`;
+  if (rounded < 0) return `<span class="delta-badge down">${rounded}%</span>`;
+  return `<span class="delta-badge">0%</span>`;
+}
+
+function calcBrandDeltaPct(brandId, metric = "views") {
+  if (!state.history || state.history.length < 2) return null;
+  const prev = Number(state.history[state.history.length - 2]?.brands?.[brandId]?.[metric] || 0);
+  const curr = Number(state.history[state.history.length - 1]?.brands?.[brandId]?.[metric] || 0);
+  if (prev === 0) return curr > 0 ? 100 : 0;
+  return ((curr - prev) / prev) * 100;
+}
+
+function calcTotalDeltaPct(metric) {
+  if (!state.history || state.history.length < 2) return null;
+  const sumAt = (snap) =>
+    Object.values(snap?.brands || {}).reduce((acc, b) => acc + Number(b?.[metric] || 0), 0);
+  const prev = sumAt(state.history[state.history.length - 2]);
+  const curr = sumAt(state.history[state.history.length - 1]);
+  if (prev === 0) return curr > 0 ? 100 : 0;
+  return ((curr - prev) / prev) * 100;
+}
+
 function fmt(n) {
   const num = Number(n || 0);
   if (num >= 1_000_000) return (num / 1_000_000).toFixed(1) + "M";
@@ -131,57 +166,73 @@ function renderBrandShowcase() {
   });
   const unread = state.inbox.filter((c) => !state.repliedIds.has(c.id)).length;
 
+  const fDelta = calcTotalDeltaPct("followers");
+  const vDelta = calcTotalDeltaPct("views");
+  const lDelta = calcTotalDeltaPct("likes");
+
   document.getElementById("summaryStrip").innerHTML = `
-    <div class="summary-cell"><div class="label">Toplam Takipçi</div><div class="val">${fmt(totF)}</div></div>
-    <div class="summary-cell"><div class="label">Toplam İzlenme</div><div class="val">${fmt(totV)}</div></div>
-    <div class="summary-cell"><div class="label">Etkileşim</div><div class="val">${fmt(totEng)}</div></div>
-    <div class="summary-cell"><div class="label">Bekleyen Yorum</div><div class="val">${unread}</div></div>
+    <div class="summary-cell"><div class="label">Toplam Takipçi</div><div class="val">${fmt(totF)}</div><div class="summary-delta">${deltaBadgeHtml(fDelta)}</div></div>
+    <div class="summary-cell"><div class="label">Toplam İzlenme</div><div class="val">${fmt(totV)}</div><div class="summary-delta">${deltaBadgeHtml(vDelta)}</div></div>
+    <div class="summary-cell"><div class="label">Etkileşim</div><div class="val">${fmt(totEng)}</div><div class="summary-delta">${deltaBadgeHtml(lDelta)}</div></div>
+    <div class="summary-cell"><div class="label">Bekleyen Yorum</div><div class="val">${unread}</div><div class="summary-delta"><span class="delta-badge">Inbox</span></div></div>
   `;
 
-  document.getElementById("brandCountLabel").textContent = `${String(brands.length).padStart(2, "0")} AKTİF MARKA`;
+  document.getElementById("brandCountLabel").textContent = `${brands.length} AKTİF MARKA`;
 
   const container = document.getElementById("brandShowcase");
   container.innerHTML = brands
-    .map((b, idx) => {
+    .map((b) => {
       const activeAccs = getActiveAccounts(b);
-      const platChips = activeAccs
-        .map((a) => `<span class="plat-chip">${esc(PLATFORM_NAMES[a.platform] || a.platform)}</span>`)
+      const brandDelta = calcBrandDeltaPct(b.id, "views");
+
+      const platBoxes = activeAccs
+        .map((a) => {
+          const icon = PLATFORM_ICONS[a.platform] || "";
+          const pname = PLATFORM_NAMES[a.platform] || a.platform;
+          const followers = a.status === "ok" ? fmt(a.metrics?.followers) : "—";
+          const views = a.status === "ok" ? fmt(a.metrics?.views) : "—";
+          return `
+            <div class="plat-stat-box">
+              <div class="plat-stat-head">
+                ${icon}
+                <span>${esc(pname)}</span>
+              </div>
+              <div class="plat-stat-pair">
+                <div>
+                  <div class="k">Takipçi</div>
+                  <div class="v">${followers}</div>
+                </div>
+                <div>
+                  <div class="k">İzlenme</div>
+                  <div class="v">${views}</div>
+                </div>
+              </div>
+            </div>`;
+        })
         .join("");
 
       return `
         <button class="brand-tile" data-brand="${esc(b.id)}" type="button">
           <div>
             <div class="tile-top">
-              <span class="tile-index">
-                <span class="brand-dot" style="background:${esc(b.color || "#111")}"></span>
-                ${String(idx + 1).padStart(2, "0")}
-              </span>
-              <span class="tile-arrow">↗</span>
-            </div>
-            <div class="tile-brand-head">
-              ${avatarHtml(b, "md")}
-              <div>
+              <div class="tile-brand-head">
+                ${avatarHtml(b, "md")}
                 <h2 class="tile-name">${esc(b.name)}</h2>
               </div>
+              <div style="display:flex;align-items:center;gap:8px">
+                ${deltaBadgeHtml(brandDelta)}
+                <span class="tile-arrow">↗</span>
+              </div>
             </div>
-            <p class="tile-desc">${esc(b.description || "")}</p>
+
+            <div class="tile-platforms-grid">
+              ${platBoxes || '<div class="muted">Aktif platform yok</div>'}
+            </div>
           </div>
 
-          <div>
-            <div class="tile-numbers">
-              <div>
-                <div class="tile-num-k">Takipçi</div>
-                <div class="tile-num-v">${fmt(b.totals?.followers)}</div>
-              </div>
-              <div>
-                <div class="tile-num-k">İzlenme</div>
-                <div class="tile-num-v">${fmt(b.totals?.views)}</div>
-              </div>
-            </div>
-            <div class="tile-footer">
-              <div class="tile-platforms">${platChips || '<span class="plat-chip">Platform yok</span>'}</div>
-              ${buildSparkline(b.id, b.color || "#111")}
-            </div>
+          <div class="tile-footer">
+            <span class="mono muted" style="font-size:0.72rem">${activeAccs.length} aktif platform</span>
+            ${buildSparkline(b.id, "var(--accent)")}
           </div>
         </button>`;
     })
@@ -252,10 +303,7 @@ function renderBrandDetail() {
       <span class="eyebrow">MARKA DETAYI</span>
       <div class="detail-title-row" style="margin-top:8px">
         ${avatarHtml(brand, "lg")}
-        <div>
-          <h1 class="detail-title" style="margin-top:0">${esc(brand.name)}</h1>
-          <p class="tile-desc" style="margin-top:4px">${esc(brand.description || "")}</p>
-        </div>
+        <h1 class="detail-title" style="margin-top:0">${esc(brand.name)}</h1>
       </div>
     </div>
     <div class="mono muted">${activeAccs.length} aktif platform</div>
