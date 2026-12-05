@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:44:37.041793+00:00",
+  "generated_at": "2026-12-05T18:46:18.509489+00:00",
   "date": "2026-12-05",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -14,7 +14,7 @@
       "totals": {
         "followers": 8,
         "views": 58,
-        "likes": 39,
+        "likes": 40,
         "comments": 0
       },
       "accounts": [
@@ -43,7 +43,7 @@
           "metrics": {
             "followers": 3,
             "views": 0,
-            "likes": 30,
+            "likes": 31,
             "comments": 0,
             "posts_count": 15
           }
@@ -66,7 +66,7 @@
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
         "followers": 18,
-        "views": 474,
+        "views": 477,
         "likes": 38,
         "comments": 2
       },
@@ -80,7 +80,7 @@
           "message": "",
           "metrics": {
             "followers": 1,
-            "views": 474,
+            "views": 477,
             "likes": 11,
             "comments": 2,
             "posts_count": 6
@@ -112,8 +112,8 @@
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
         "followers": 16,
-        "views": 11233,
-        "likes": 139,
+        "views": 11299,
+        "likes": 140,
         "comments": 1
       },
       "accounts": [
@@ -126,7 +126,7 @@
           "message": "",
           "metrics": {
             "followers": 12,
-            "views": 11233,
+            "views": 11299,
             "likes": 80,
             "comments": 1,
             "posts_count": 14
@@ -142,7 +142,7 @@
           "metrics": {
             "followers": 4,
             "views": 0,
-            "likes": 59,
+            "likes": 60,
             "comments": 0,
             "posts_count": 14
           }
@@ -433,7 +433,7 @@
       "url": "https://www.youtube.com/watch?v=TS0bqbq7jys",
       "thumbnail": "https://i.ytimg.com/vi/TS0bqbq7jys/mqdefault.jpg",
       "published_at": "2026-12-05T08:00:34Z",
-      "views": 77,
+      "views": 74,
       "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
@@ -526,20 +526,6 @@
       "platform": "youtube"
     },
     {
-      "id": "X9PinSEyr1k",
-      "title": "Red Bell Pepper vs Orange vs Kiwi — More Vitamin C? #shorts",
-      "url": "https://www.youtube.com/watch?v=X9PinSEyr1k",
-      "thumbnail": "https://i.ytimg.com/vi/X9PinSEyr1k/mqdefault.jpg",
-      "published_at": "2026-12-05T15:00:36Z",
-      "views": 4,
-      "likes": 1,
-      "comments": 1,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "UmFcFPBk_cU",
       "title": "Corner Pop: Clothes 🎯 Where do you wear it? #shorts",
       "url": "https://www.youtube.com/watch?v=UmFcFPBk_cU",
@@ -593,6 +579,20 @@
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
+      "platform": "youtube"
+    },
+    {
+      "id": "X9PinSEyr1k",
+      "title": "Red Bell Pepper vs Orange vs Kiwi — More Vitamin C? #shorts",
+      "url": "https://www.youtube.com/watch?v=X9PinSEyr1k",
+      "thumbnail": "https://i.ytimg.com/vi/X9PinSEyr1k/mqdefault.jpg",
+      "published_at": "2026-12-05T15:00:36Z",
+      "views": 3,
+      "likes": 1,
+      "comments": 1,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
@@ -669,10 +669,10 @@
       "id": "18400652428160109",
       "title": "🧩 Vacation 🎯 Where do you find this?",
       "url": "https://www.instagram.com/reel/DgkpT0-hS8M/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/945415146_1848425062966800_135746179323301931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Bo5FeWF3MzAQ7kNvwFTwX9j&_nc_oc=AdobY_hSGjZRBvN4KFcnBSVyXqLj6k9EiLoF1dAKJ3OG484m_iSg9V4VjeuAOmtuCdg&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQIrQU1bRnd6qLEBA5yklqrPIIhoLEytKtUeoBAWC0IP9j0MCJP4QkFUq6vOFUFqbWmQ6rtKNmdwfg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUN-O1tTDKrur4mhoL-bAK-GAlEJTe7CXYhQUHGazqCLQ&oe=6B1A252A",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/945415146_1848425062966800_135746179323301931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Bo5FeWF3MzAQ7kNvwHbra6u&_nc_oc=Adod1QB7ircNOch0in1Vc7_6b-i3HnDqBdC0Ex5xXg0BmhtKFBDVmuawwYmASFpnOsE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQLwrX3jT9zhpLccvUroqqq9hbjgbJf9ttHlme_bkyuIotlBky2vLZgj7At_trkMODz7tdn_d_qt2Q&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVwIKQyIMC_6VZneqHVB79gs-SBDlchmqy2YbAwXQQJ8g&oe=6B1A252A",
       "published_at": "2026-12-05T15:53:26+0000",
       "views": 0,
-      "likes": 2,
+      "likes": 3,
       "comments": 0,
       "brand_id": "corner_pop",
       "brand_name": "Corner Pop",
@@ -683,7 +683,7 @@
       "id": "18293174377294715",
       "title": "🧩 Sports 🎯 Which sport uses this?",
       "url": "https://www.instagram.com/reel/DgiGjrKPJlT/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/945985265_1754677216037249_8640720955636437933_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=emwi0PEeVSwQ7kNvwFk7zl3&_nc_oc=AdqWvz_JLus7eHqO58zUU0zT3QrLpaTwJSGR81-C58Q1LTH9mZdYhEhBGGhj0A9j09k&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQKZ96mOklLsereK0DlWM9e8ZnK69fJZUJ3aautu97b61xOZbynxwtWd08WNwHJU7R6jbMk8sb3OPQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWy8VsovhBju6SjhHJ_rryTtRwr2uSL4EKkxoHxPeDhkg&oe=6B1A1C27",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/945985265_1754677216037249_8640720955636437933_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=emwi0PEeVSwQ7kNvwHkFEnr&_nc_oc=Adoh0MJ8_JhZBhoR3GRREgGtgzJ4g7BlIA6aPDGLgtgquQxuwpH7xwEVbVWSr-GKfCk&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQJ9F9ZF0_Ldcu1apQ6ml50sSgahtQfd0CMnZYbskSpcB78BaiNKJWZHWRuP11ybLorddWPGQDEFxA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWd2tUv7fSWRfn0_ZKO0z6aSK2-kV_vBpE7Ew9tjzo5mA&oe=6B1A1C27",
       "published_at": "2026-12-04T16:11:18+0000",
       "views": 0,
       "likes": 3,
@@ -697,7 +697,7 @@
       "id": "18059138279811171",
       "title": "🧩 Food 🎯 Which food group is it?",
       "url": "https://www.instagram.com/reel/DgfoVN1Mz3t/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/943217478_1972361777508365_6124720943497099952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9k90zTbZShIQ7kNvwGcAWnK&_nc_oc=AdpxAZh9j5TCrplJG_CyeYf7pcVAygWyA-TFvaWAz2AsdTRV7zvgC_UI7AGUelOCWpY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQLCgSWfZ4yKjB2lb4ytDzJG4tzCgHmpUGvPa5FsGCgNPuKeFbq7L2Nc0SPbRIj81XhTtSG2n8LMow&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUj50ALjzoyhT--LybyTbKhsSwS0VNaG15Nfsr0wItwTg&oe=6B1A0C02",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/943217478_1972361777508365_6124720943497099952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9k90zTbZShIQ7kNvwHo1aBP&_nc_oc=Adrv9iT2VBIDRkgwolVOAHwN1vIqFMCDMmgQp7_FXpOPAcLws5uN72WfbLorfUVTYxM&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQKvuSHioeqb3afJMBRBnTHBHJRRSBNufB1lOZyRcQjj6aLk--W3wGSdLeX_XqrR-aP5uouqTfmo8Q&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQX_R8QdLwcll88K1Ii6CE9mOi5FN2kGQzr16C_41JCQOQ&oe=6B1A4442",
       "published_at": "2026-12-03T17:08:37+0000",
       "views": 0,
       "likes": 2,
@@ -711,7 +711,7 @@
       "id": "17998215978055935",
       "title": "🧩 Clothes 🎯 Where do you wear it?",
       "url": "https://www.instagram.com/reel/DgdDYRPMTpR/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/940654649_2241813510096860_9000001203256593242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=x1ztPccvVCAQ7kNvwG2GAFU&_nc_oc=Adpv1SJBgw5N6J-Cm6uzqKPrSongixod7Ev9Zl4__ljJD7nU5FSA8L1SucLUS3BundE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQIbCO84MHM7zpUM96HCEIph79-OVvoTpKu3zzY3l_O60ESmmSXBEi_9ZwbnTbSdIUpVFQhgNu8yGQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUW-pV2XLqvWWDumvX2htD7B00SdshcQv_vA5Hl4-DpZQ&oe=6B1A299C",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/940654649_2241813510096860_9000001203256593242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=x1ztPccvVCAQ7kNvwGtjIN2&_nc_oc=AdoPVIYrI60m34Sjxmb2WSLFQzye9aQC_5QKuziyWjFp4DsGTkFcTMXOVCtnUfwe0xM&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQIHZ5seH0ssrbtj1m5h80uVoSnbniNcAukKxr4LM06YlNm5TEhifKJ6tk19w31WZkUKsaSPyNMSxA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWi9RzVMj2Gvs3MVFG0DuLt0k6Zo7bymSbgHkdB194U0g&oe=6B1A299C",
       "published_at": "2026-12-02T17:07:11+0000",
       "views": 0,
       "likes": 3,
@@ -725,7 +725,7 @@
       "id": "18178905085454826",
       "title": "🧩 Rooms 🎯 Which room does it belong in?",
       "url": "https://www.instagram.com/reel/Dgadul3TuM0/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/937907214_1671160994740848_4836305104470937263_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rDqSNLpyh78Q7kNvwFWzSH1&_nc_oc=Adrp7vSJGvQOg1WG_JFxgOMTcCwzdEQjXALJvrd7lRO3h6Ql6HU0XcTRVdYb2SC7TTc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQJJxCSfs7P5b4PgglbMYix25oH8WYbFptrsd1O6y8EfGnWZRhZxDhmAfWmi3ZZMUGa4QP1b0NRnuw&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUNz7xZ13ahwTdaH-JBL9-BXO25fIYE3Mt8XbOzHtZJ8A&oe=6B1A1D83",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/937907214_1671160994740848_4836305104470937263_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rDqSNLpyh78Q7kNvwGbe4FY&_nc_oc=Adp689iB6GJz5c4vAa8W-FTJLkTuJVYqPdS74ZdrFCXF1G-mzwsMfA3rNDx5SOSkJqY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQKiI8fU6rRexSOA-RYDDpD_tA0EjbxP1t7XA21fXnf97ygLYXLkRvJEgdOnVsRLpLEbg2pLnKCUbQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWWAmNpmuSdp24LYMUgRZn_9ujpYF-0lorBGvp9MVnbSw&oe=6B1A1D83",
       "published_at": "2026-12-01T16:59:44+0000",
       "views": 0,
       "likes": 3,
@@ -739,7 +739,7 @@
       "id": "18123689650977985",
       "title": "🧩 Numbers 🎯 How many items are there?",
       "url": "https://www.instagram.com/reel/DgX0CsbAMFw/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/934050864_2238110350135027_7834856154668909044_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lnotYcRUSDkQ7kNvwF9FVaL&_nc_oc=AdpBB_Z6mXgUCi3fg635FUEuG7C6panKXrSqkzdqpbcsbSKYrQ1y5RjaLOZ9b3d-wr0&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQLON4qqPygKc3ttGZYrwnhmn-PyGJhSlwHE6fdSpE-DVnqVdICq7Oed_N123FoWq_85fL6mM_79Yw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWF-cum2qlxC4XhJQdHuUeVt_Fri-8MB4oXYESLW0NREQ&oe=6B1A3547",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/934050864_2238110350135027_7834856154668909044_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lnotYcRUSDkQ7kNvwHdZyNs&_nc_oc=AdpaX9uUlH1IXmH4s_FibyfSyhCL8DBtQMaQQyjkPbBoj_jyokqk-8M6BKAgEBXfhy4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQJC479w_NIhyQf7zxLiifBcgC4ih5jLbKdeYsYHJjMtjOZ7t0D-wXmPZVz7oer7uV50L8IO9MKBwQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXAKS4NPS3Xaa6_KdLl8qPgHkTdNjo5OrqIDNB8Fj7Jgg&oe=6B1A3547",
       "published_at": "2026-11-30T16:17:19+0000",
       "views": 0,
       "likes": 3,
@@ -753,7 +753,7 @@
       "id": "18649293643045150",
       "title": "🧩 Shapes 🎯 Which shape does it match?",
       "url": "https://www.instagram.com/reel/DgVMpEXiTZ5/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/935985718_1106083659097868_47953101522188941_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ZOD0867WU48Q7kNvwHrAhzj&_nc_oc=AdohXjXvihpxE0VGlTbnOQVJWTZ45zsMruuMEY7bdVGaZS_GLLtl0T06cHB_CaUpAfw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQJkn6-ZTxF4y_fPIp1nXvm3rEqr4dUP1KDfgESOROk50DajtTGIkiSdt5BkeeZwIMq4GYyP8zvcMw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUVdePkQ0fLM54lBq9Kny8AU0k3f1f3UFrZxpnHOKblPg&oe=6B1A0420",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/935985718_1106083659097868_47953101522188941_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=kxdeYd8gkOgQ7kNvwFbUbkZ&_nc_oc=AdrpaVOimDUc6dsHueK99sqobMLjwgZV_Qz3E75Fj7oICDbChn_x2xKRAbGjB4oAkEU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQJlww2PSnjbaVMdrpp3jtq_I1W2LSQpX8k8dEAXAuUHb4ly2oH8BOtGp8-GAQeMV3_73tWVAaRn-g&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVGWykYHSczhEBevuSULkxwv_t3_X8shgOPKJaWf8pQ1Q&oe=6B1A3C60",
       "published_at": "2026-11-29T15:54:34+0000",
       "views": 0,
       "likes": 5,
@@ -767,7 +767,7 @@
       "id": "18095028473213873",
       "title": "🧩 Colors 🎯 Which color does it match?",
       "url": "https://www.instagram.com/reel/DgSn5ayz-N4/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/931692195_1693123636158625_4250339842846023178_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_Zs0VxkTPZQQ7kNvwERHXp_&_nc_oc=Adpnlrl8PfO9nmyXIMgvq8BNB1cBJJcc5Xy_Qgi0olOo0YDtD7b6AtwKh-wlI0cghEE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQKCY_EQkLErclS4woBNTEBSnA-BC4rVSOa5OJs2MDVe77mobTDI7Cgm6dr0aZxI4A_ZBf0dLowtmw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXTby74BJau4cyZYgRJbmXCRPScZdXkpCKryJsl7ZW1fw&oe=6B1A2DDC",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/931692195_1693123636158625_4250339842846023178_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_Zs0VxkTPZQQ7kNvwFnQoP2&_nc_oc=AdqCJ0da6myEfwvBNydt721cFURxUW2p9o2ZUeISZorPON5xk13vjYTi6-BqQaL_lEE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQITy_bawNi1wpINYCUJn5446DkCYaaLHEb0kdG_pP6Dwz_cd7fN4LEfJX5Jnu5ylUHOIsTcSWHM9w&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWPThqBUP45vSnAbZP-Jkf8H0REwtrGH74dKOPZjWEnZg&oe=6B1A2DDC",
       "published_at": "2026-11-28T15:54:48+0000",
       "views": 0,
       "likes": 3,
@@ -781,7 +781,7 @@
       "id": "18577421770076783",
       "title": "🧩 Weather 🎯 Which weather is this for?",
       "url": "https://www.instagram.com/reel/DgQnosEBWqd/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/933672486_2918907698509788_5611709881378217733_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=42kne-yXNN8Q7kNvwFMpVPr&_nc_oc=Adp3wXKMYrnABHh8J1jwryDAg6JbaMt_2uoGGK9uA686ndn2KCzcxT7uPKphuQ_CvK4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQJr4tsBWjCWmSJR8WP4Wg8r5kxwIuoWfFYCHOI456OEHZ4hxTfoQp5H36yWA_3y0d-irHVb4JR98w&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXWdEdt2BqP-kYg0qad1JiXZ8zPPjh5HfMZce2hkPpU1Q&oe=6B1A1746",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/933672486_2918907698509788_5611709881378217733_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=42kne-yXNN8Q7kNvwEvJ2SX&_nc_oc=Ado1CZf_2v8OwKEPSWhJr_IDqbjOjEtUlsSKn3KhbKQD_viw6ko8YUIDr296rZJRYD4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQKFo_uLXamBk1ilOj97encJm3WTDtmoycy0HJUEv4P8dLXUXHF4ghE6Ct6fbHI_yyVOCrTELlbNTA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXXfPaYcZ_BmMuxCSUjMPvYLU_oCB_kYKsXd9LCEyI4GQ&oe=6B1A1746",
       "published_at": "2026-11-27T21:13:53+0000",
       "views": 0,
       "likes": 3,
@@ -795,7 +795,7 @@
       "id": "18414160393092259",
       "title": "🧩 Seasons 🎯 Which season does it belong to?",
       "url": "https://www.instagram.com/reel/DgPgM4jupNg/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/936487036_4692547404404914_4728787523586279296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ld9uotspGF4Q7kNvwHO_GQH&_nc_oc=Adqt9cHCSt6aoNl_Ec2MN2v1l04JoNUcGfJ-y_8CbiWUFylcJtP6WE88v1DI9zeyhBs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QuPjoimLMpMFtutr3FPbFg&_nc_tpa=Q5bMBQIfDLAsJdADyBtQxMScwyDIPJYc-2S6dslqW0uRlg1xOw-33GFQ0iW0mrST_CO5V_PkHSeikkrOtg&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQU7myHi4irBUolTOSpUTrMoQxJZlhSjbrWxN4nhT-WR6A&oe=6B1A3961",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/936487036_4692547404404914_4728787523586279296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ld9uotspGF4Q7kNvwGU5sDO&_nc_oc=Adom5ITw5uV6JE3NOe0c3naXN6HOdowedLsu2sEMQnXhJkf8nLDB8j1UYwXejCSfF7g&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=h2mkbydc8vB1Pmj-xjMuqA&_nc_tpa=Q5bMBQKuKBRMCUK537Z12Fc6bH2QvoXfNxewDuh4-9hoIjwpoGweKV3z9XeCw9KWXD9QW-0sH3m8n6FwGQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQURbdcZhmNKxm4KolMfLINpIVejitsdH8QhYM8-C6CL9A&oe=6B1A3961",
       "published_at": "2026-11-27T10:49:40+0000",
       "views": 0,
       "likes": 3,
@@ -809,7 +809,7 @@
       "id": "17921711166524446",
       "title": "🐾 Cogito sordu: Yapay zeka bir gün hissedebilir mi?",
       "url": "https://www.instagram.com/reel/Dgjo45ApBWU/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/946258688_1628418025177463_6425613718903603263_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4BlWLoRt7BgQ7kNvwHlINmb&_nc_oc=AdpME_Q0-1ayAD4l7qNLsTS-M2kiUNVUJgCDL6TW8F3jRKiEwIaReaWjoZWsB-ZPhxs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gFS8ozZvQUmZDyuytFgTbg&_nc_tpa=Q5bMBQIh-pMHRzkMs0SylHZEdju76g1DcZSaKsQ9L2pOdzNYBzYIURz49g9_n_4ECfj7qo2LBosuJhWv1Q&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQW2rFonZGLySTfpxciNHiKSoVhYhMItc0c57Y2zOOjIpw&oe=6B1A107E",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/946258688_1628418025177463_6425613718903603263_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4BlWLoRt7BgQ7kNvwEAPgwl&_nc_oc=AdrMS-BTup7rjQMj35qZjIVuqfFkjuWy6UKwOS1pe-o4ElvKJYFquGSMDNtbflSCUJ8&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4geVgE2SB83UYVCfyiUJoQ&_nc_tpa=Q5bMBQIZ8aMri7Pk2h3TSc1tQBhbMO6Mnl0eyKAQIivigaY40ni4ePVFprg9XUgDR8dsKHKfZjbEjHreng&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXhKZWwohTaXHlSYwouU10ieNMg0pNUpeQ5gCmUcRjKqA&oe=6B1A48BE",
       "published_at": "2026-12-05T06:30:25+0000",
       "views": 0,
       "likes": 1,
@@ -823,7 +823,7 @@
       "id": "17897721795437444",
       "title": "🐾 Cogito sordu: Unutmak neden gereklidir?",
       "url": "https://www.instagram.com/reel/DghF4S_yY1P/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/939793662_1144039385067428_9214136857732056135_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0OVKAvbNxhwQ7kNvwFkxLwh&_nc_oc=AdouwlwckC-7lpFE2ipK4fH7G1nlcyHsDJSSZwkvaJZ2SVE-iCkCgmgqIC41x5fLXuY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gFS8ozZvQUmZDyuytFgTbg&_nc_tpa=Q5bMBQJaViq0cV31Dkoa2Qv8xHZItuMi1pP2fWp8OwD9l-vDaBPwwSbZKABp_C4LbfazqBFFed4FCR_Yfg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUg86VFK0dbiCVJfTjCJJnf0L8U2gRxewVVNJJy5yTWpw&oe=6B1A2FE3",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/939793662_1144039385067428_9214136857732056135_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0OVKAvbNxhwQ7kNvwFf9w_s&_nc_oc=Adqju5kekSnHfUMMFwth0RUjQJBTXlnHOCwxznyLjmAk8P4RAwYM9BN5GNiGhBVCV0k&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4geVgE2SB83UYVCfyiUJoQ&_nc_tpa=Q5bMBQIRfW63BXQX1DiqrN8RbWJh4q-D_Hg_18MP9B9cqQOla-wlyodFG5sioIP1jSSLo69nM-qpQiGihA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQW4uxvTkHUFhMQGTjljO4InGuKN83ZNqoDt0J6SR_Wdcg&oe=6B1A2FE3",
       "published_at": "2026-12-04T06:46:01+0000",
       "views": 0,
       "likes": 1,
@@ -837,7 +837,7 @@
       "id": "18094988666218057",
       "title": "🐾 Cogito sordu: Mutluluk bir hedef mi, yoksa yan etki mi?",
       "url": "https://www.instagram.com/reel/DgeoqeyJlll/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/943700290_1127762569889053_115987972502549155_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=21RkqB282FAQ7kNvwH2a0ks&_nc_oc=Adois5UB-GDABczj0lBJK2B62FDmMIcdSsxA1Pi-X3Z4BOGu0MNcrtSQ9kGkPCpqnk4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gFS8ozZvQUmZDyuytFgTbg&_nc_tpa=Q5bMBQIjE21F7PJPkEO6E9UYqoOY-YI9ppuCAMD4EUy2mZBVEymCeciD812lJe3rtIvEXYjknZKCInpV8g&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWJHXe46mBVSxD9VAdFg3hhJHhGIKqpZaiiXDK9OsQ5XA&oe=6B1A0828",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/943700290_1127762569889053_115987972502549155_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=21RkqB282FAQ7kNvwGsYD4x&_nc_oc=AdoSGExhhIoKQ3F7I51Rf0y2ZrlkK7KaglQCLNZSHMmAOdFFKhyv3c80Ff8EpMnrYCE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4geVgE2SB83UYVCfyiUJoQ&_nc_tpa=Q5bMBQL0sEWnS5orHN0oGFKiT--6aKDlTI8vpCchyvjtIg01u19MSdTbTU_uXdQELXgr82scO9VvbPZ7sQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUjO0U_3pbORrymbjAF-zRO1xk64Ze-aTzPLlTaSUp7bg&oe=6B1A4068",
       "published_at": "2026-12-03T07:52:14+0000",
       "views": 0,
       "likes": 1,
@@ -851,7 +851,7 @@
       "id": "17976977949177927",
       "title": "🐾 Cogito sordu: İnsan neden rüya görür?",
       "url": "https://www.instagram.com/reel/DgcDdT5On46/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/941356533_2450444062031072_2373127425463779388_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0OiS0ZnKNpkQ7kNvwEOYXLx&_nc_oc=AdqoMIO88e-U8yR_lsPkgdqkQSVjM8MCTce_8Oun6AMnweBaa7mrpxQLiKRgBsAdCqI&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gFS8ozZvQUmZDyuytFgTbg&_nc_tpa=Q5bMBQJvJPPY7IigIru2QyXci9WCXjrt2XQpCFmlJsgds6tHoU8NY-806dotRiuYR4RxDgfN-1psR0ko_A&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU2eqfEcxAe53klLkcM1eBZRneYz-6cLqPz2X9ksskHsw&oe=6B1A214A",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/941356533_2450444062031072_2373127425463779388_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0OiS0ZnKNpkQ7kNvwF41d5P&_nc_oc=AdqcMVOBc_t_tUDwAjXKHYAUo3fkZ3DyNZekOYpaZP-QJo7Fgm94BRRvAit0xzeSYH4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4geVgE2SB83UYVCfyiUJoQ&_nc_tpa=Q5bMBQKtPyK7PXiyQJ-r821MSPdjhiRQYPnvvj3A4EOtx6WInVaQNBSD6vNYYYFlk8Hcig3c9SHCwMPJ9A&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQW4qumC7yunYJLmc9Zhwk9TpG3XN0YnP38P85p7BjgZTg&oe=6B1A214A",
       "published_at": "2026-12-02T07:48:38+0000",
       "views": 0,
       "likes": 1,
