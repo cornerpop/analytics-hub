@@ -389,5 +389,28 @@
         "comments": 3
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "brands": {
+      "corner_pop": {
+        "followers": 11,
+        "views": 68,
+        "likes": 29,
+        "comments": 0
+      },
+      "cogito": {
+        "followers": 18,
+        "views": 3103,
+        "likes": 16,
+        "comments": 0
+      },
+      "3_rivals": {
+        "followers": 34,
+        "views": 15108,
+        "likes": 134,
+        "comments": 3
+      }
+    }
   }
 ]
