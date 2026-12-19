@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:42:53.046227+00:00",
+  "generated_at": "2026-12-19T08:34:23.181636+00:00",
   "date": "2026-12-19",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -113,7 +113,7 @@
       "totals": {
         "followers": 36,
         "views": 17305,
-        "likes": 147,
+        "likes": 148,
         "comments": 3
       },
       "accounts": [
@@ -127,7 +127,7 @@
           "metrics": {
             "followers": 28,
             "views": 17305,
-            "likes": 72,
+            "likes": 73,
             "comments": 3,
             "posts_count": 21
           }
@@ -180,15 +180,15 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 1,
-        "today_views": 1,
-        "users_7d": 6,
-        "views_7d": 7,
-        "delta_7d_pct": 100.0,
-        "active_users_30d": 91,
-        "pageviews_30d": 130,
-        "sessions_30d": 109,
-        "engagement_rate": 19.3,
+        "today_users": 2,
+        "today_views": 2,
+        "users_7d": 7,
+        "views_7d": 8,
+        "delta_7d_pct": 133.3,
+        "active_users_30d": 92,
+        "pageviews_30d": 131,
+        "sessions_30d": 110,
+        "engagement_rate": 19.1,
         "avg_session_sec": 65,
         "daily_7d": [
           {
@@ -201,13 +201,13 @@
           },
           {
             "date": "20261219",
-            "users": 1
+            "users": 2
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 80
+            "views": 81
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -221,7 +221,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 77
+            "sessions": 78
           },
           {
             "source": "Organic Search",
@@ -343,8 +343,8 @@
       "url": "https://www.youtube.com/watch?v=HPjdyGhYa8w",
       "thumbnail": "https://i.ytimg.com/vi/HPjdyGhYa8w/mqdefault.jpg",
       "published_at": "2026-12-18T13:57:03Z",
-      "views": 784,
-      "likes": 12,
+      "views": 789,
+      "likes": 13,
       "comments": 0,
       "brand_id": "3_rivals",
       "brand_name": "3 Rivals",
@@ -691,7 +691,7 @@
       "id": "17999218248061929",
       "title": "🧩 Zoo Animals 🎯 What belongs to each animal?",
       "url": "https://www.instagram.com/reel/DhGGhxlBxTc/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958273951_1826387041979633_2111570100759125559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bDGbtK5lxp0Q7kNvwEHV4bJ&_nc_oc=AdpXjaU6D_z2nFI0NGkmZkzOWwV_cW5ybNChfXxO7-vaHtz3zWnPzlneMPoRk1QGAAk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQKOa0iTCd1vlot1tKMta91izd9D0CHZVeR1eudUDK_dL9p4Adca-183JHL9fSfIK9Xrqs1HPkpfoQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUcsi78FvQf6VvZdOBbNhi9iV8DCAZEM-74ze2eEbFkow&oe=6B2BFC89",
+      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958273951_1826387041979633_2111570100759125559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bDGbtK5lxp0Q7kNvwEUsNTi&_nc_oc=AdqOiQVO6qoKawOcrUeDoQiUAUB_IVhc7zz9VunazFZRLOUB6-z6A861XQ1DDxslq1Q&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQIgP2BD2LuOcPQHpSLajUzwqVMWSJuQ-oGoIWOc-EZlF1tgAEvy8iTXV3YFo0ZHX-mHCjWh3AustA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWt0edhJ0ZsSPL6i27SCeJpJlBQmHu-N3kAbGI7BAeUjg&oe=6B2BFC89",
       "published_at": "2026-12-18T15:43:35+0000",
       "views": 0,
       "likes": 1,
@@ -705,7 +705,7 @@
       "id": "17966759286069246",
       "title": "🧩 Body Parts 🎯 Where do you use it?",
       "url": "https://www.instagram.com/reel/DhDiH6TTfnL/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958374830_1877717093422194_3969856626380750443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WXAWZ9QuJkEQ7kNvwGRqfv1&_nc_oc=AdpCMIB2_vge6MinBqoZqt8GBPY5WkWaFw0nK5BgOGKcgc3k-YbaYcj_wwtACwqoLVo&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQJAhrDa4TbKm5ypus0GmHXOmCMJX3nTWnZqY88cO-BY8HMQHt6F2qlil9Pwo_ZNqALG7vDI7UYYyA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXhedWO0mNtEmTKdNOGaognDqpc1hZ8Rq5CNdBvwS87Ug&oe=6B2BFC59",
+      "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958374830_1877717093422194_3969856626380750443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WXAWZ9QuJkEQ7kNvwGyZfnr&_nc_oc=AdqPrGueM7-eL4U4X6W3RP6LBowoElduG1AERQu-DqQ-_zhIpVCukwtzn1VvSTOx-J0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQJ_FJ-JuUHWzHoPBepZorDAluKcbXelA7u3DrsdHqTZUd2QVoC9WY47XdA8VAB-7T9gjDVJvn8sdA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXre3bzCD3CFq4ENyNm34Z4eVh_dxGzKVPFph-Eza8OiA&oe=6B2BFC59",
       "published_at": "2026-12-17T15:47:03+0000",
       "views": 0,
       "likes": 3,
@@ -719,7 +719,7 @@
       "id": "17977109283007652",
       "title": "🧩 Hygiene 🎯 Which daily routine?",
       "url": "https://www.instagram.com/reel/DhA9cVgTpIi/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958841736_1478151847787233_5350200597123930187_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2z_s8HXpzQkQ7kNvwFuON8I&_nc_oc=AdoqN4WpVR6rgHtqYsZm9is4z0wVVzUsKiZ0XsnLGYk5KX_U-wHKedvRCj0JuYH--cI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQLyIWYaQdrcJuLdJCJQRC15i11_r0XD-wcNufM9qkZntylrUQNKtlUmQU0UZn8ffS_tJYgr5dCnKw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQU5CDcV-y05tRCPPCsXZI4xJltT-lqnLWlAFG5usbNPOw&oe=6B2BF808",
+      "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958841736_1478151847787233_5350200597123930187_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2z_s8HXpzQkQ7kNvwE7vSWU&_nc_oc=AdoSz9tV-T6wAXiX9CQFpIJU6jfSPzuCtLoePbTwwwaOj_38-GuFJhN--ICj-IuPEi4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQIZqm2zSLTmJwVEJ2GyPoMQg-4fCRav7Z9GSIHF9xtN4LjRI8vFu-8HI_ragtlDjXlQdgbPJeXzdg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVJht_RAn_tmFza1unF4s8ydyMk_C8AhtVohbFFLirI7w&oe=6B2C3048",
       "published_at": "2026-12-16T15:48:06+0000",
       "views": 0,
       "likes": 0,
@@ -733,7 +733,7 @@
       "id": "18139176626506131",
       "title": "🧩 Feelings 🎯 What goes with this feeling?",
       "url": "https://www.instagram.com/reel/Dg-fRFssOVX/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/948800999_1174035565515919_3994921618408273104_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4kCe3L2-KRAQ7kNvwEACJar&_nc_oc=AdrsW0bS7ee8Vu6h1Oy9ua85syNkxSsByY8EF6yXMaG58_K-wIYDYn13aT8uG3uTkfY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQIiQW-DQz7iB2ulfee6Pjk-yPVIljT09AorCdRGnjVWhlvEGQngZ2-Xu98xO2h4AK272fCUF3vcZQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV4At5VeIk9D_Fl9ZA0diZi5f85iwUdSyOw43HILt7dDg&oe=6B2C1590",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/948800999_1174035565515919_3994921618408273104_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4kCe3L2-KRAQ7kNvwFQUcLc&_nc_oc=AdoGzBU3zhFeFoBhHexsQRo8UT6yYucm0cHPUvaffgzrUIXO2XuEVhtdy6lKE4EeAWk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQKmiPrZy62V_sgszFBSItspdAC_HRfV_z_EFoVwvkGh7OhgpBLLQHaEVlljPJM1D2IKiixSODjntg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWY6rrMFSpK816zpEymNVJyNqJx0r7EXTyZ3QVl4g9P1w&oe=6B2C1590",
       "published_at": "2026-12-15T16:45:52+0000",
       "views": 0,
       "likes": 3,
@@ -747,7 +747,7 @@
       "id": "18128153956938051",
       "title": "🧩 Space 🎯 Match in outer space!",
       "url": "https://www.instagram.com/reel/Dg76ogYhNI4/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958141586_1501586215471341_560881394396944965_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2z660XK-pjAQ7kNvwEi_kob&_nc_oc=AdoxbxD0pKjNExbkCE55AGYDtgYJJkIOd7uoQewssxr-a3MhK_MkB51kM1tbzX29W54&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQJnkBhlEdlHjI-010IcthYRsGVv8Ml5TraptClsaV5wqzJpPG7SK9VfvWCNgmWhTRjvYvnraBjjtw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWaUQOO1fn_I6gBTX6fV6T_wZeFfrF99B0Zj0XH8byphg&oe=6B2C0F36",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958141586_1501586215471341_560881394396944965_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2z660XK-pjAQ7kNvwF-1zkx&_nc_oc=AdrT_qtDhPZH_XD4Jdq3PqXNPzemWAtFj5nfQlWHLHZkLlB5X89eOBvoiyERj_aSECY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQJYuypi2k6PuHGSPPOAEWxYlhbtxgkPhGtBd_zgfTRQONZ-LiuK3tBODr9W6KSgy1rMvjWNB0X78w&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWGH4W0ddsaWnOoXexHamPbVq3DRwt91jc6G6SvXe6wJg&oe=6B2C0F36",
       "published_at": "2026-12-14T16:47:19+0000",
       "views": 0,
       "likes": 2,
@@ -761,7 +761,7 @@
       "id": "17913205509598566",
       "title": "🧩 Busy Jobs 🎯 Who uses this?",
       "url": "https://www.instagram.com/reel/Dg5SMcQAvLl/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958295812_3600890376737824_6862668182298348880_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jf3jZwuHhJQQ7kNvwH0yGnX&_nc_oc=AdoO-Xs3QTKQdIr4iF9R-J8NS2qtN7KATArpJ6KWIa0ijL6BYuXZbBTYg-tQLuhsPYw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQI78FXS0mzJ1EdAadXg4qvpWhzu-oWNCkCjIHW1Z_SQwECGoh7xwOr5tzlT7uCp7InyPGyAymEGRg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVMraWncKrUDhblCGOG-c2DrFmGpX6tYSgnd2mb0Jq1ZQ&oe=6B2BFA3D",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958295812_3600890376737824_6862668182298348880_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jf3jZwuHhJQQ7kNvwHHQOAN&_nc_oc=AdpjWciIsdsrRKLVkotdWCCfli4hgdgVgRQIpVP4xwgVkTIxMV92EZ2DCgmTThphTfw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQJrBWgyjijsMnzCyJ8pqtMvoXYL6F7MvidnnyqukWtl1P6r_JHMUZuL2umE00Z053SrEPsb75dPKw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWHEMIBu-71ni7ZSqw1-uCOoq3ScAQOf--rUsOQT5o5fA&oe=6B2BFA3D",
       "published_at": "2026-12-13T16:15:23+0000",
       "views": 0,
       "likes": 6,
@@ -775,7 +775,7 @@
       "id": "17970760611226332",
       "title": "🧩 Music 🎯 Which instrument family?",
       "url": "https://www.instagram.com/reel/Dg2teqyuBhO/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958104094_1885704762775690_494032532944385268_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WSYMv9gJIrwQ7kNvwF0dr4q&_nc_oc=AdqycPnTro2yWm_caBUHK060kp12cAwucrIB5FDqFDGPokocQmE55qPHG-WS5ZIaNXM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQLIPCvDo1zwMaUobSmd19B7plMfuwdJ7Snuimo5-3YtA3_wrpwj3PWIYNDeLGAe277MhKi_sIvPfg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUUr2791drxkCalWmUDBQthY9mSzkxo32cRSTX5eMZ7Vw&oe=6B2C2232",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958104094_1885704762775690_494032532944385268_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WSYMv9gJIrwQ7kNvwGjHnw9&_nc_oc=AdpZ--XKRObrwoHryc_FruNqfzz57NLxKDFM61smCwVnYygdaWE38Lg0h9d_akleoJA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQIH31zPgLmAFYh5FieAKCAJrITPQCuJ_5Z-9Ct60j-n9NGIw_URcN-EKcOm33HmMT0O_rjzrj9ejg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQULcuhQY0P3YFUIfFQlQYUzStcl7H1-HXQ4bfVyw1cQ3A&oe=6B2C2232",
       "published_at": "2026-12-12T16:16:23+0000",
       "views": 0,
       "likes": 3,
@@ -789,7 +789,7 @@
       "id": "17901561651411984",
       "title": "🧩 Animal Homes 🎯 Where do they live?",
       "url": "https://www.instagram.com/reel/Dg0LWcABHRB/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/952285832_1832429002222186_1668090522457035164_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=frAgoblFyhsQ7kNvwE9IDZt&_nc_oc=AdpcvW3qR-GNP615bYPumH8qi01ieWN_gu-bou95uIpDom5HE6qN1zSTTJPv5qq6hKo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQK9yndvvzeN9-AIExTaZM85XA9TNiTv57EnsyNDgk_FLzP43aylNhGSUdrOt63gC2KOZC0Y-chBnQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUqh4eVnuBDpBgAWbaVdI8DMWaD_iaFRX5GhtiCGJsIdw&oe=6B2C1BF3",
+      "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952285832_1832429002222186_1668090522457035164_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=frAgoblFyhsQ7kNvwErf65P&_nc_oc=Adr1AiAdSTMHiD8_VN4myfXcg71SfETEAmkz4bH4DMJQEfPhXOZWXPtYE2O-nPvDa04&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQJZgDe1G-zRkGP58J5JsYjR6zRLHzL7SXzLBMVcPi_t2zly2t-WW735mAewtid12bZaw3RPH-Tbsw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWTXUzyenQU9zD92YIscpu3hduf4iQhcetvZiW1Mi7zMQ&oe=6B2C1BF3",
       "published_at": "2026-12-11T16:39:25+0000",
       "views": 0,
       "likes": 2,
@@ -803,7 +803,7 @@
       "id": "18071876756792541",
       "title": "🧩 Recycling 🎯 Which bin does it go in?",
       "url": "https://www.instagram.com/reel/DgxnZb2B3xV/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/950699856_2347347419140808_6239545690346875883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=yx1t4lY-yLsQ7kNvwHclPrt&_nc_oc=AdoB_Rsx_mTV43lSHKzqF42qEw4YpKETVFq4S54wG4p3DdzlNOkRKaiqqx5iYNjBDM8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQJEMrdDMF3CLgtAM01SkJO2tl9fe_7e0__Mja4r_3gzQ76vWbT2EBXivwGLmCHdkpf-6NC_ki6tng&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQViY1YK3ay_uRJtAnS4qUPlFK67POyYBPW5xp7IkCZoag&oe=6B2C107F",
+      "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/950699856_2347347419140808_6239545690346875883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=yx1t4lY-yLsQ7kNvwHpyd7G&_nc_oc=Adr-W4nA1EqjgE6sumJHGJkFBK1fDth8L2m7PB3N2HksWYlytqqjhmS6KpaZkjHjUac&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQKZUanYA96dveQhmh9DwBLvCkIQ0AapgsX78mkMRIRVJMyOVJrpwAXyVimWyYQ0ukS7qK4SmTmkJw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVBkvJ8CkG_xC7fCBdWRBYR4xejFVZwrY7qOMmVzk3SPQ&oe=6B2C107F",
       "published_at": "2026-12-10T16:46:45+0000",
       "views": 0,
       "likes": 2,
@@ -817,7 +817,7 @@
       "id": "17879424018586913",
       "title": "🧩 Time of Day 🎯 When does this happen?",
       "url": "https://www.instagram.com/reel/DgvDgXThXKM/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/945691556_985214787776648_2099433529336845842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WFIBbFVzypUQ7kNvwHsc5pC&_nc_oc=AdqIf9_eMhOCzpVTy1egWmc0IJK5kVL4DBlu1D3Qfp8jp2R9cn2Z-eVy52PfzHNnLGg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=v4ILENhrzIbzk1InI3gW-A&_nc_tpa=Q5bMBQJXAQN0syWJaixP0LCZDeRSEEtQYjrpxAtXtUREqNDmeNoyTx3lio951fwN19fyZjzVF6unbsh0Yw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQX97H42hg9xfaVIJq-liQoCL46mjKP4hAbh_Q2-hr47MQ&oe=6B2BF5B6",
+      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/945691556_985214787776648_2099433529336845842_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WFIBbFVzypUQ7kNvwGz6Umb&_nc_oc=Adr7NWNpcokqe1cqOfW2NIRkTUlCyZLCyMQbO6fDSik5o4UxNK55lf7s8llr8mT3zrU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0EZcgWD7szZV6E4N_Un7wA&_nc_tpa=Q5bMBQL9pc0mXrQZFpb9UPuogUzOEBwLxSZtCvngEEhVlm1jPl8IsJ7HSjjN6ivDZYPF3HSCgm65slIw7g&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUr636kl5Ce3qE_cXnHTH65AmVeW0IW81g9be9xFApabQ&oe=6B2C2DF6",
       "published_at": "2026-12-09T16:54:51+0000",
       "views": 0,
       "likes": 4,
