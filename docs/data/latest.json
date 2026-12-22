@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:45:50.923333+00:00",
+  "generated_at": "2026-12-22T15:43:12.384456+00:00",
   "date": "2026-12-22",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -100,7 +100,7 @@
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
         "followers": 30,
-        "views": 20144,
+        "views": 20510,
         "likes": 93,
         "comments": 2
       },
@@ -114,7 +114,7 @@
           "message": "",
           "metrics": {
             "followers": 30,
-            "views": 20144,
+            "views": 20510,
             "likes": 93,
             "comments": 2,
             "posts_count": 25
@@ -157,15 +157,15 @@
       "message": "",
       "metrics": {
         "today_users": 6,
-        "today_views": 7,
+        "today_views": 8,
         "users_7d": 27,
-        "views_7d": 36,
+        "views_7d": 37,
         "delta_7d_pct": 100.0,
         "active_users_30d": 106,
-        "pageviews_30d": 153,
-        "sessions_30d": 128,
-        "engagement_rate": 17.2,
-        "avg_session_sec": 69,
+        "pageviews_30d": 154,
+        "sessions_30d": 129,
+        "engagement_rate": 17.1,
+        "avg_session_sec": 68,
         "daily_7d": [
           {
             "date": "20261217",
@@ -195,7 +195,7 @@
         "top_pages": [
           {
             "path": "/",
-            "views": 103
+            "views": 104
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -213,7 +213,7 @@
           },
           {
             "source": "Organic Search",
-            "sessions": 18
+            "sessions": 19
           },
           {
             "source": "Referral",
@@ -303,7 +303,7 @@
       "url": "https://www.youtube.com/watch?v=V4cqXKfEk5Y",
       "thumbnail": "https://i.ytimg.com/vi/V4cqXKfEk5Y/mqdefault.jpg",
       "published_at": "2026-12-19T13:44:45Z",
-      "views": 1419,
+      "views": 1431,
       "likes": 6,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -359,7 +359,7 @@
       "url": "https://www.youtube.com/watch?v=SKxTk8QRygI",
       "thumbnail": "https://i.ytimg.com/vi/SKxTk8QRygI/mqdefault.jpg",
       "published_at": "2026-12-20T13:57:16Z",
-      "views": 642,
+      "views": 637,
       "likes": 5,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -373,7 +373,7 @@
       "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
       "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
       "published_at": "2026-12-21T16:49:31Z",
-      "views": 546,
+      "views": 516,
       "likes": 7,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -513,7 +513,7 @@
       "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
       "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
       "published_at": "2026-12-22T07:54:09Z",
-      "views": 74,
+      "views": 96,
       "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
@@ -533,6 +533,20 @@
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
+      "platform": "youtube"
+    },
+    {
+      "id": "OHrL-N83Fqc",
+      "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
+      "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
+      "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
+      "published_at": "2026-12-22T14:22:26Z",
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
@@ -673,20 +687,6 @@
       "brand_id": "corner_pop",
       "brand_name": "Corner Pop",
       "brand_color": "#ff5c7c",
-      "platform": "youtube"
-    },
-    {
-      "id": "OHrL-N83Fqc",
-      "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
-      "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
-      "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
-      "published_at": "2026-12-22T14:22:26Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
       "platform": "youtube"
     }
   ]
