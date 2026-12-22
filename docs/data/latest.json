@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:43:47.927681+00:00",
+  "generated_at": "2026-12-22T17:39:16.367924+00:00",
   "date": "2026-12-22",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -60,7 +60,7 @@
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
         "followers": 1,
-        "views": 3872,
+        "views": 3928,
         "likes": 8,
         "comments": 0
       },
@@ -74,7 +74,7 @@
           "message": "",
           "metrics": {
             "followers": 1,
-            "views": 3872,
+            "views": 3928,
             "likes": 8,
             "comments": 0,
             "posts_count": 19
@@ -101,7 +101,7 @@
       "totals": {
         "followers": 31,
         "views": 20510,
-        "likes": 94,
+        "likes": 95,
         "comments": 2
       },
       "accounts": [
@@ -115,7 +115,7 @@
           "metrics": {
             "followers": 31,
             "views": 20510,
-            "likes": 94,
+            "likes": 95,
             "comments": 2,
             "posts_count": 25
           }
@@ -289,7 +289,7 @@
       "url": "https://www.youtube.com/watch?v=9Ytsh3OEhWY",
       "thumbnail": "https://i.ytimg.com/vi/9Ytsh3OEhWY/mqdefault.jpg",
       "published_at": "2026-12-15T16:56:36Z",
-      "views": 1642,
+      "views": 1641,
       "likes": 12,
       "comments": 1,
       "brand_id": "3_rivals",
@@ -303,7 +303,7 @@
       "url": "https://www.youtube.com/watch?v=V4cqXKfEk5Y",
       "thumbnail": "https://i.ytimg.com/vi/V4cqXKfEk5Y/mqdefault.jpg",
       "published_at": "2026-12-19T13:44:45Z",
-      "views": 1452,
+      "views": 1431,
       "likes": 6,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -331,8 +331,22 @@
       "url": "https://www.youtube.com/watch?v=HPjdyGhYa8w",
       "thumbnail": "https://i.ytimg.com/vi/HPjdyGhYa8w/mqdefault.jpg",
       "published_at": "2026-12-18T13:57:03Z",
-      "views": 1201,
+      "views": 1202,
       "likes": 18,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
+      "id": "GJ29emzvpB4",
+      "title": "Lewandowski vs C. Ronaldo vs Messi — More Hat-Tricks? 🎩⚽ #shorts",
+      "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
+      "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
+      "published_at": "2026-12-21T16:49:31Z",
+      "views": 792,
+      "likes": 9,
       "comments": 0,
       "brand_id": "3_rivals",
       "brand_name": "3 Rivals",
@@ -354,26 +368,12 @@
       "platform": "youtube"
     },
     {
-      "id": "GJ29emzvpB4",
-      "title": "Lewandowski vs C. Ronaldo vs Messi — More Hat-Tricks? 🎩⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
-      "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
-      "published_at": "2026-12-21T16:49:31Z",
-      "views": 757,
-      "likes": 8,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "SKxTk8QRygI",
       "title": "Rungrado vs Wembley vs Camp Nou — Bigger Stadium? 🎯 #shorts",
       "url": "https://www.youtube.com/watch?v=SKxTk8QRygI",
       "thumbnail": "https://i.ytimg.com/vi/SKxTk8QRygI/mqdefault.jpg",
       "published_at": "2026-12-20T13:57:16Z",
-      "views": 653,
+      "views": 654,
       "likes": 5,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -480,13 +480,13 @@
       "platform": "youtube"
     },
     {
-      "id": "RvuLQXqgmH0",
-      "title": "Cogito sordu: Evrende yalnız mıyız, yoksa henüz duyamıyor muyuz? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=RvuLQXqgmH0",
-      "thumbnail": "https://i.ytimg.com/vi/RvuLQXqgmH0/mqdefault.jpg",
-      "published_at": "2026-12-19T07:37:00Z",
-      "views": 119,
-      "likes": 0,
+      "id": "Xr03WCSw5yM",
+      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
+      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
+      "published_at": "2026-12-22T07:54:09Z",
+      "views": 120,
+      "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
@@ -494,13 +494,13 @@
       "platform": "youtube"
     },
     {
-      "id": "Xr03WCSw5yM",
-      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
-      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
-      "published_at": "2026-12-22T07:54:09Z",
-      "views": 109,
-      "likes": 1,
+      "id": "RvuLQXqgmH0",
+      "title": "Cogito sordu: Evrende yalnız mıyız, yoksa henüz duyamıyor muyuz? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=RvuLQXqgmH0",
+      "thumbnail": "https://i.ytimg.com/vi/RvuLQXqgmH0/mqdefault.jpg",
+      "published_at": "2026-12-19T07:37:00Z",
+      "views": 119,
+      "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
@@ -541,7 +541,7 @@
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
       "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
       "published_at": "2026-12-22T14:22:26Z",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "brand_id": "3_rivals",
