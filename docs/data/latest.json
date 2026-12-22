@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:55:49.459257+00:00",
+  "generated_at": "2026-12-22T14:45:50.923333+00:00",
   "date": "2026-12-22",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -30,7 +30,7 @@
             "views": 70,
             "likes": 0,
             "comments": 0,
-            "posts_count": 28
+            "posts_count": 29
           }
         },
         {
@@ -61,7 +61,7 @@
       "totals": {
         "followers": 1,
         "views": 3872,
-        "likes": 7,
+        "likes": 8,
         "comments": 0
       },
       "accounts": [
@@ -75,7 +75,7 @@
           "metrics": {
             "followers": 1,
             "views": 3872,
-            "likes": 7,
+            "likes": 8,
             "comments": 0,
             "posts_count": 19
           }
@@ -101,7 +101,7 @@
       "totals": {
         "followers": 30,
         "views": 20144,
-        "likes": 95,
+        "likes": 93,
         "comments": 2
       },
       "accounts": [
@@ -115,9 +115,9 @@
           "metrics": {
             "followers": 30,
             "views": 20144,
-            "likes": 95,
+            "likes": 93,
             "comments": 2,
-            "posts_count": 24
+            "posts_count": 25
           }
         },
         {
@@ -156,15 +156,15 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 5,
-        "today_views": 6,
-        "users_7d": 26,
-        "views_7d": 35,
+        "today_users": 6,
+        "today_views": 7,
+        "users_7d": 27,
+        "views_7d": 36,
         "delta_7d_pct": 100.0,
-        "active_users_30d": 105,
-        "pageviews_30d": 152,
-        "sessions_30d": 127,
-        "engagement_rate": 17.3,
+        "active_users_30d": 106,
+        "pageviews_30d": 153,
+        "sessions_30d": 128,
+        "engagement_rate": 17.2,
         "avg_session_sec": 69,
         "daily_7d": [
           {
@@ -189,13 +189,13 @@
           },
           {
             "date": "20261222",
-            "users": 5
+            "users": 6
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 102
+            "views": 103
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -209,7 +209,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 94
+            "sessions": 95
           },
           {
             "source": "Organic Search",
@@ -303,7 +303,7 @@
       "url": "https://www.youtube.com/watch?v=V4cqXKfEk5Y",
       "thumbnail": "https://i.ytimg.com/vi/V4cqXKfEk5Y/mqdefault.jpg",
       "published_at": "2026-12-19T13:44:45Z",
-      "views": 1360,
+      "views": 1419,
       "likes": 6,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -359,7 +359,7 @@
       "url": "https://www.youtube.com/watch?v=SKxTk8QRygI",
       "thumbnail": "https://i.ytimg.com/vi/SKxTk8QRygI/mqdefault.jpg",
       "published_at": "2026-12-20T13:57:16Z",
-      "views": 630,
+      "views": 642,
       "likes": 5,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -373,7 +373,7 @@
       "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
       "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
       "published_at": "2026-12-21T16:49:31Z",
-      "views": 590,
+      "views": 546,
       "likes": 7,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -508,6 +508,20 @@
       "platform": "youtube"
     },
     {
+      "id": "Xr03WCSw5yM",
+      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
+      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
+      "published_at": "2026-12-22T07:54:09Z",
+      "views": 74,
+      "likes": 1,
+      "comments": 0,
+      "brand_id": "cogito",
+      "brand_name": "Cogito",
+      "brand_color": "#6c8cff",
+      "platform": "youtube"
+    },
+    {
       "id": "19XwJYwM6VI",
       "title": "Cogito sordu: İlk izlenim gerçekten doğruyu mu söyler? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=19XwJYwM6VI",
@@ -522,40 +536,26 @@
       "platform": "youtube"
     },
     {
-      "id": "Xr03WCSw5yM",
-      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
-      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
-      "published_at": "2026-12-22T07:54:09Z",
-      "views": 48,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "cogito",
-      "brand_name": "Cogito",
-      "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "KDBOzegIHYE",
-      "title": "Lion Roar vs Pistol Shrimp vs Howler Monkey — Louder Animal? 🏆 #3rivals",
-      "url": "https://www.youtube.com/watch?v=KDBOzegIHYE",
-      "thumbnail": "https://i.ytimg.com/vi/KDBOzegIHYE/mqdefault.jpg",
-      "published_at": "2026-12-06T18:50:33Z",
-      "views": 17,
-      "likes": 2,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "5qjajlmitp8",
       "title": "Corner Pop: Busy Jobs 🎯 Who uses this? #shorts",
       "url": "https://www.youtube.com/watch?v=5qjajlmitp8",
       "thumbnail": "https://i.ytimg.com/vi/5qjajlmitp8/mqdefault.jpg",
       "published_at": "2026-12-13T14:31:28Z",
       "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "brand_id": "corner_pop",
+      "brand_name": "Corner Pop",
+      "brand_color": "#ff5c7c",
+      "platform": "youtube"
+    },
+    {
+      "id": "GDXTj_Oz2wY",
+      "title": "Corner Pop: Garden 🎯 Match the garden friends! #shorts",
+      "url": "https://www.youtube.com/watch?v=GDXTj_Oz2wY",
+      "thumbnail": "https://i.ytimg.com/vi/GDXTj_Oz2wY/mqdefault.jpg",
+      "published_at": "2026-12-22T14:06:09Z",
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "brand_id": "corner_pop",
@@ -676,17 +676,17 @@
       "platform": "youtube"
     },
     {
-      "id": "dBFjtIHqW9o",
-      "title": "Corner Pop: Time of Day 🎯 When does this happen? #shorts",
-      "url": "https://www.youtube.com/watch?v=dBFjtIHqW9o",
-      "thumbnail": "https://i.ytimg.com/vi/dBFjtIHqW9o/mqdefault.jpg",
-      "published_at": "2026-12-09T15:01:12Z",
+      "id": "OHrL-N83Fqc",
+      "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
+      "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
+      "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
+      "published_at": "2026-12-22T14:22:26Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
       "platform": "youtube"
     }
   ]
