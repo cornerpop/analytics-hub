@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:54:19.988012+00:00",
+  "generated_at": "2026-12-22T09:46:17.629142+00:00",
   "date": "2026-12-22",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -12,9 +12,9 @@
       "emoji": "🎯",
       "description": "Görsel bulmaca ve kategori oyunları",
       "totals": {
-        "followers": 12,
+        "followers": 7,
         "views": 70,
-        "likes": 26,
+        "likes": 0,
         "comments": 0
       },
       "accounts": [
@@ -36,17 +36,11 @@
         {
           "platform": "instagram",
           "label": "Corner Pop Instagram",
-          "profile_name": "@cornerpopgame",
-          "profile_url": "https://www.instagram.com/cornerpopgame/",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 5,
-            "views": 0,
-            "likes": 26,
-            "comments": 0,
-            "posts_count": 31
-          }
+          "profile_name": "Corner Pop Instagram",
+          "profile_url": "",
+          "status": "error",
+          "message": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841480857434301",
+          "metrics": {}
         },
         {
           "platform": "tiktok",
@@ -65,9 +59,9 @@
       "emoji": "🧠",
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
-        "followers": 17,
+        "followers": 1,
         "views": 3872,
-        "likes": 11,
+        "likes": 7,
         "comments": 0
       },
       "accounts": [
@@ -89,17 +83,11 @@
         {
           "platform": "instagram",
           "label": "Cogito Instagram",
-          "profile_name": "@cogito.asking",
-          "profile_url": "https://www.instagram.com/cogito.asking/",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 16,
-            "views": 0,
-            "likes": 4,
-            "comments": 0,
-            "posts_count": 52
-          }
+          "profile_name": "Cogito Instagram",
+          "profile_url": "",
+          "status": "error",
+          "message": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841475228661545",
+          "metrics": {}
         }
       ]
     },
@@ -111,10 +99,10 @@
       "emoji": "🚦",
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
-        "followers": 41,
-        "views": 19617,
-        "likes": 215,
-        "comments": 3
+        "followers": 30,
+        "views": 20144,
+        "likes": 94,
+        "comments": 2
       },
       "accounts": [
         {
@@ -126,7 +114,7 @@
           "message": "",
           "metrics": {
             "followers": 30,
-            "views": 19617,
+            "views": 20144,
             "likes": 94,
             "comments": 2,
             "posts_count": 24
@@ -135,32 +123,20 @@
         {
           "platform": "instagram",
           "label": "3 Rivals Instagram",
-          "profile_name": "@3rivals.official",
-          "profile_url": "https://www.instagram.com/3rivals.official/",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 11,
-            "views": 0,
-            "likes": 121,
-            "comments": 1,
-            "posts_count": 28
-          }
+          "profile_name": "3 Rivals Instagram",
+          "profile_url": "",
+          "status": "error",
+          "message": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841443500957585",
+          "metrics": {}
         },
         {
           "platform": "facebook",
           "label": "3 Rivals Facebook",
-          "profile_name": "3 Rivals",
-          "profile_url": "https://www.facebook.com/1507436835776511",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 0,
-            "views": 0,
-            "likes": 0,
-            "comments": 0,
-            "posts_count": 10
-          }
+          "profile_name": "3 Rivals Facebook",
+          "profile_url": "",
+          "status": "error",
+          "message": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1507436835776511",
+          "metrics": {}
         },
         {
           "platform": "tiktok",
@@ -313,7 +289,7 @@
       "url": "https://www.youtube.com/watch?v=9Ytsh3OEhWY",
       "thumbnail": "https://i.ytimg.com/vi/9Ytsh3OEhWY/mqdefault.jpg",
       "published_at": "2026-12-15T16:56:36Z",
-      "views": 1640,
+      "views": 1641,
       "likes": 12,
       "comments": 1,
       "brand_id": "3_rivals",
@@ -327,7 +303,7 @@
       "url": "https://www.youtube.com/watch?v=V4cqXKfEk5Y",
       "thumbnail": "https://i.ytimg.com/vi/V4cqXKfEk5Y/mqdefault.jpg",
       "published_at": "2026-12-19T13:44:45Z",
-      "views": 1303,
+      "views": 1295,
       "likes": 6,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -383,7 +359,7 @@
       "url": "https://www.youtube.com/watch?v=SKxTk8QRygI",
       "thumbnail": "https://i.ytimg.com/vi/SKxTk8QRygI/mqdefault.jpg",
       "published_at": "2026-12-20T13:57:16Z",
-      "views": 627,
+      "views": 619,
       "likes": 5,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -411,7 +387,7 @@
       "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
       "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
       "published_at": "2026-12-21T16:49:31Z",
-      "views": 429,
+      "views": 448,
       "likes": 6,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -539,6 +515,20 @@
       "published_at": "2026-12-21T08:06:02Z",
       "views": 64,
       "likes": 1,
+      "comments": 0,
+      "brand_id": "cogito",
+      "brand_name": "Cogito",
+      "brand_color": "#6c8cff",
+      "platform": "youtube"
+    },
+    {
+      "id": "Xr03WCSw5yM",
+      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
+      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
+      "published_at": "2026-12-22T07:54:09Z",
+      "views": 31,
+      "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
@@ -697,160 +687,6 @@
       "brand_id": "corner_pop",
       "brand_name": "Corner Pop",
       "brand_color": "#ff5c7c",
-      "platform": "youtube"
-    },
-    {
-      "id": "18178819528458633",
-      "title": "🧩 Color Mix 🎯 More colors!",
-      "url": "https://www.instagram.com/reel/DhN2Rf5RFge/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958165986_2394024154749962_8828808722303438011_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vqFu0yKqe-4Q7kNvwHkICF1&_nc_oc=Ado0oBjhSqH2Xl9ex3Mv58seBxZr4exaviPJBnzGC8pfb7bTuh9xVfO4DqbmGzLk4p0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQJ5d5xlXgui0tT1sHZjb4pZOrYFnTcZplj-4EI61W6khLOVvFuxBYiyLZaTfWx8cPHfcLJo4OhcbA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWcUqhpeUu1V6CIfDIdjjjOn3o74f0_sDfarHJjsgbLxA&oe=6B301FB8",
-      "published_at": "2026-12-21T15:55:48+0000",
-      "views": 0,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "18030314822866893",
-      "title": "🧩 Toys 🎯 Sort the toys!",
-      "url": "https://www.instagram.com/reel/DhLQMLSP4_S/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958174211_1202103592153685_3963012478513843746_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2NLwKm9xlXgQ7kNvwGTB3aT&_nc_oc=AdoN_iokKfd2Xy-x6Qrkfdywc4vSpYfV88ST2TCLomjzWNVRpF4J3E32gkBRMCv4Vko&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQJP34ew5h-t1XEx1pTNbHQMa6T2qz48IBlLNWOCLJ9MskPYdUBIMHAJTMPggiQq9WqtkNq1qoR_Ig&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWxaBAcEAW_6P5WT_tEUcFgNWXmgRqVAQNjEE7-poDMDA&oe=6B301EA9",
-      "published_at": "2026-12-20T15:44:32+0000",
-      "views": 0,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "17880846597582500",
-      "title": "🧩 Garden 🎯 Match the garden friends!",
-      "url": "https://www.instagram.com/reel/DhIrCy_hUkF/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958298221_1659911459271024_1616379817035892593_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=P4iU0_BmIvAQ7kNvwGAU1ro&_nc_oc=AdoDj_JPlLUARWBb8KSSPRJYq1qr2HHyAVMMjSHVdbGN0jr3pEECc8NR0Sgm2GOi56g&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQKVIO5JYZnTvvzI7rt9D9EGrnLma4CtOvEgT2MxD5AKs4IXcgUBuvPwkw4XMQ7cv005DYfduXtu4w&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWt6X-qQJ8LWiJdUqeKBs71vMLf8bg5MtHjL9-NjWsIUQ&oe=6B2FF894",
-      "published_at": "2026-12-19T15:41:13+0000",
-      "views": 0,
-      "likes": 6,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "17999218248061929",
-      "title": "🧩 Zoo Animals 🎯 What belongs to each animal?",
-      "url": "https://www.instagram.com/reel/DhGGhxlBxTc/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958273951_1826387041979633_2111570100759125559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dQSZ-IzzC-EQ7kNvwGrJhIQ&_nc_oc=AdqqX_p36y4bAIhq3Fw_k6Z9SOthhjmr70UB-4g6uHI42snd0QzQvqJttrEf7-EwH3U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQL1z5cpaPscXjOeL5Iekloa_rKICreEQLp1Q6nP10nC_kF8PlXMtKufidU_MjJQZUWkrCBbSmuioA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVXt0DeCsHff9Nu2KDTr4etQ6qknjYvrPIrJsl9o1FFHg&oe=6B302949",
-      "published_at": "2026-12-18T15:43:35+0000",
-      "views": 0,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "17966759286069246",
-      "title": "🧩 Body Parts 🎯 Where do you use it?",
-      "url": "https://www.instagram.com/reel/DhDiH6TTfnL/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958374830_1877717093422194_3969856626380750443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QPiQ_taRTiwQ7kNvwH1IhF2&_nc_oc=Ado0Au8ROBx18v7j8sh_y7jYlL_ngj2a88AbY1dIqZSo7W4gLFkn4do3z4iwEDN4vMA&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQKO8wXq_bGeF9-2pLoE3Tv8Lj3UJWq8DBK4RN-LSlAY_tYP-5kC6HyzRVxpUpqJAr3UmdMSAgGb6Q&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUloE41Rgdmw2rYP0m2hblXmLO6vM4zs91pfUhyXqc8Nw&oe=6B302919",
-      "published_at": "2026-12-17T15:47:03+0000",
-      "views": 0,
-      "likes": 3,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "17977109283007652",
-      "title": "🧩 Hygiene 🎯 Which daily routine?",
-      "url": "https://www.instagram.com/reel/DhA9cVgTpIi/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958841736_1478151847787233_5350200597123930187_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eOjY5KduTFoQ7kNvwGztwSO&_nc_oc=AdpHfdE2HJwWXECM0r-dZZBdlFUikIXwnh7eOn6ELlL68jajs61Nx4srMHY6akUkNsg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQI39WOV1B94QXukpBtCcD5z09c7H32TexQIn3W6zCzmpq_ga6179GzM2Naoh95fYChs9Uxy5D3OwA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWdDK-5XXsxRUZ8gj03bB-ghcVI0g1lhO1sP7cxBzuRLA&oe=6B3024C8",
-      "published_at": "2026-12-16T15:48:06+0000",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "18139176626506131",
-      "title": "🧩 Feelings 🎯 What goes with this feeling?",
-      "url": "https://www.instagram.com/reel/Dg-fRFssOVX/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/948800999_1174035565515919_3994921618408273104_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6heEHGOjPWoQ7kNvwGIgD6D&_nc_oc=AdpiOdwykQTm0Yp20j6pjxcG8n4UlqNZqj4mR3lJ4mlRs3eLTcPP5PNJ2L84Z2Y29R4&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQIryn8T0ZcjCXq9GqgzAiryTVaXMfPbHiwayk4YqVatuTh1tC6OiLsBG1Mpn0G36py8zIzAjCNidQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWVJhCkzIrScpXcVbaxXp2hN0FL5hDF2_3J8jkMb6K65Q&oe=6B300A10",
-      "published_at": "2026-12-15T16:45:52+0000",
-      "views": 0,
-      "likes": 3,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "18128153956938051",
-      "title": "🧩 Space 🎯 Match in outer space!",
-      "url": "https://www.instagram.com/reel/Dg76ogYhNI4/",
-      "thumbnail": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958141586_1501586215471341_560881394396944965_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=sawg4n-YAocQ7kNvwH5j8tE&_nc_oc=Adrzgc3EVGPytveHCc--TvQMGFC4i04co5kE8Imz7ArotxXfMMwSZv47vn7FOA3JAAs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQIoMLhIg_SKWxJUc80GACzlP2GKiYh9gsdzq0nJtOacLkbKh-7vioBoaekOqkylq5l32aFoaPygcg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVN33jwTZZwKdEnGaOV4x7aDz1tT9Kg_6Y87yb8Biwkyw&oe=6B3003B6",
-      "published_at": "2026-12-14T16:47:19+0000",
-      "views": 0,
-      "likes": 2,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "17913205509598566",
-      "title": "🧩 Busy Jobs 🎯 Who uses this?",
-      "url": "https://www.instagram.com/reel/Dg5SMcQAvLl/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958295812_3600890376737824_6862668182298348880_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pPivmLa7GUkQ7kNvwF3DDWK&_nc_oc=Adqa867Cgo5iwkl5Ls5124JBtjlPsTD6x63eOWIOrrDvCz2Ogs05qIq7nOyVA0IEfww&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQLMaMJ4bnqhg24ExSE9hA5qaL9B8kHMClM609VHXaOPAuYa82tURyXQKSF3-D3yjC2msLpE7GKNRQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUWeXgBOmXDppggPAdOvp_FFTg5ZYUI_FMs0UY6GYwk6A&oe=6B3026FD",
-      "published_at": "2026-12-13T16:15:23+0000",
-      "views": 0,
-      "likes": 6,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "17970760611226332",
-      "title": "🧩 Music 🎯 Which instrument family?",
-      "url": "https://www.instagram.com/reel/Dg2teqyuBhO/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958104094_1885704762775690_494032532944385268_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rZwqag_UpzQQ7kNvwFA_SBd&_nc_oc=AdpySvZlWlLFtkYBdZnvKvmvyf4kQM8xuDkXqnPGWjWynXzgyV86CQTsWzqpwQbPEIE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=79CPSViTe_BSw0ZRVwzGpg&_nc_tpa=Q5bMBQIiKxfONmkVJDnVplWd1tKB-3dX7qTVv2o80zV4ujfe3nC7-dvV-YgmTJRjw0ybAxGAQUVnZ92oCQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV41_lNjg5JavDSefYmohMRwk-0XikG1Op-ttg0RoDExg&oe=6B3016B2",
-      "published_at": "2026-12-12T16:16:23+0000",
-      "views": 0,
-      "likes": 3,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "instagram"
-    },
-    {
-      "id": "Xr03WCSw5yM",
-      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
-      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
-      "published_at": "2026-12-22T07:54:09Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "cogito",
-      "brand_name": "Cogito",
-      "brand_color": "#6c8cff",
       "platform": "youtube"
     }
   ]

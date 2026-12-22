@@ -486,22 +486,22 @@
     "date": "2026-12-22",
     "brands": {
       "corner_pop": {
-        "followers": 12,
+        "followers": 7,
         "views": 70,
-        "likes": 26,
+        "likes": 0,
         "comments": 0
       },
       "cogito": {
-        "followers": 17,
+        "followers": 1,
         "views": 3872,
-        "likes": 11,
+        "likes": 7,
         "comments": 0
       },
       "3_rivals": {
-        "followers": 41,
-        "views": 19617,
-        "likes": 215,
-        "comments": 3
+        "followers": 30,
+        "views": 20144,
+        "likes": 94,
+        "comments": 2
       }
     }
   }
