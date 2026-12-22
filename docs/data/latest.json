@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:38:09.335709+00:00",
+  "generated_at": "2026-12-22T21:29:39.570661+00:00",
   "date": "2026-12-22",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -156,15 +156,15 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 7,
-        "today_views": 10,
-        "users_7d": 28,
-        "views_7d": 39,
+        "today_users": 0,
+        "today_views": 0,
+        "users_7d": 29,
+        "views_7d": 40,
         "delta_7d_pct": 100.0,
-        "active_users_30d": 107,
-        "pageviews_30d": 156,
-        "sessions_30d": 131,
-        "engagement_rate": 16.8,
+        "active_users_30d": 106,
+        "pageviews_30d": 155,
+        "sessions_30d": 130,
+        "engagement_rate": 16.9,
         "avg_session_sec": 67,
         "daily_7d": [
           {
@@ -189,13 +189,13 @@
           },
           {
             "date": "20261222",
-            "users": 7
+            "users": 8
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 105
+            "views": 104
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -209,7 +209,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 96
+            "sessions": 95
           },
           {
             "source": "Organic Search",
@@ -229,11 +229,11 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 1,
-        "today_views": 1,
-        "users_7d": 4,
-        "views_7d": 6,
-        "delta_7d_pct": 300.0,
+        "today_users": 0,
+        "today_views": 0,
+        "users_7d": 3,
+        "views_7d": 5,
+        "delta_7d_pct": 50.0,
         "active_users_30d": 11,
         "pageviews_30d": 17,
         "sessions_30d": 12,
@@ -345,7 +345,7 @@
       "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
       "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
       "published_at": "2026-12-21T16:49:31Z",
-      "views": 792,
+      "views": 870,
       "likes": 9,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -438,6 +438,20 @@
       "platform": "youtube"
     },
     {
+      "id": "Xr03WCSw5yM",
+      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
+      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
+      "published_at": "2026-12-22T07:54:09Z",
+      "views": 180,
+      "likes": 1,
+      "comments": 0,
+      "brand_id": "cogito",
+      "brand_name": "Cogito",
+      "brand_color": "#6c8cff",
+      "platform": "youtube"
+    },
+    {
       "id": "ZM_0KH4Os98",
       "title": "Cogito sordu: İnsan en çok kendini mi, başkalarını mı kandırır? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=ZM_0KH4Os98",
@@ -477,20 +491,6 @@
       "brand_id": "3_rivals",
       "brand_name": "3 Rivals",
       "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "Xr03WCSw5yM",
-      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
-      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
-      "published_at": "2026-12-22T07:54:09Z",
-      "views": 144,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "cogito",
-      "brand_name": "Cogito",
-      "brand_color": "#6c8cff",
       "platform": "youtube"
     },
     {
@@ -541,7 +541,7 @@
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
       "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
       "published_at": "2026-12-22T14:22:26Z",
-      "views": 8,
+      "views": 10,
       "likes": 0,
       "comments": 0,
       "brand_id": "3_rivals",
