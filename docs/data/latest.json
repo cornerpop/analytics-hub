@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:43:33.113346+00:00",
+  "generated_at": "2026-12-22T11:38:35.798676+00:00",
   "date": "2026-12-22",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -61,7 +61,7 @@
       "totals": {
         "followers": 1,
         "views": 3872,
-        "likes": 7,
+        "likes": 8,
         "comments": 0
       },
       "accounts": [
@@ -75,7 +75,7 @@
           "metrics": {
             "followers": 1,
             "views": 3872,
-            "likes": 7,
+            "likes": 8,
             "comments": 0,
             "posts_count": 19
           }
@@ -101,7 +101,7 @@
       "totals": {
         "followers": 30,
         "views": 20144,
-        "likes": 94,
+        "likes": 95,
         "comments": 2
       },
       "accounts": [
@@ -115,7 +115,7 @@
           "metrics": {
             "followers": 30,
             "views": 20144,
-            "likes": 94,
+            "likes": 95,
             "comments": 2,
             "posts_count": 24
           }
@@ -156,16 +156,16 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 1,
-        "today_views": 2,
-        "users_7d": 23,
-        "views_7d": 31,
+        "today_users": 3,
+        "today_views": 3,
+        "users_7d": 24,
+        "views_7d": 32,
         "delta_7d_pct": 100.0,
-        "active_users_30d": 102,
-        "pageviews_30d": 148,
-        "sessions_30d": 124,
-        "engagement_rate": 16.9,
-        "avg_session_sec": 62,
+        "active_users_30d": 103,
+        "pageviews_30d": 149,
+        "sessions_30d": 125,
+        "engagement_rate": 16.8,
+        "avg_session_sec": 69,
         "daily_7d": [
           {
             "date": "20261217",
@@ -189,13 +189,13 @@
           },
           {
             "date": "20261222",
-            "users": 1
+            "users": 3
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 98
+            "views": 99
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -209,7 +209,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 92
+            "sessions": 93
           },
           {
             "source": "Organic Search",
@@ -289,7 +289,7 @@
       "url": "https://www.youtube.com/watch?v=9Ytsh3OEhWY",
       "thumbnail": "https://i.ytimg.com/vi/9Ytsh3OEhWY/mqdefault.jpg",
       "published_at": "2026-12-15T16:56:36Z",
-      "views": 1640,
+      "views": 1641,
       "likes": 12,
       "comments": 1,
       "brand_id": "3_rivals",
@@ -303,7 +303,7 @@
       "url": "https://www.youtube.com/watch?v=V4cqXKfEk5Y",
       "thumbnail": "https://i.ytimg.com/vi/V4cqXKfEk5Y/mqdefault.jpg",
       "published_at": "2026-12-19T13:44:45Z",
-      "views": 1303,
+      "views": 1378,
       "likes": 6,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -368,6 +368,20 @@
       "platform": "youtube"
     },
     {
+      "id": "GJ29emzvpB4",
+      "title": "Lewandowski vs C. Ronaldo vs Messi — More Hat-Tricks? 🎩⚽ #shorts",
+      "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
+      "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
+      "published_at": "2026-12-21T16:49:31Z",
+      "views": 485,
+      "likes": 7,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
       "id": "u_twGFtP2TA",
       "title": "Usain Bolt vs Hippo vs Grizzly Bear — Faster Runner? 🎯 #shorts",
       "url": "https://www.youtube.com/watch?v=u_twGFtP2TA",
@@ -376,20 +390,6 @@
       "views": 461,
       "likes": 7,
       "comments": 1,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "GJ29emzvpB4",
-      "title": "Lewandowski vs C. Ronaldo vs Messi — More Hat-Tricks? 🎩⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
-      "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
-      "published_at": "2026-12-21T16:49:31Z",
-      "views": 429,
-      "likes": 6,
-      "comments": 0,
       "brand_id": "3_rivals",
       "brand_name": "3 Rivals",
       "brand_color": "#22c55e",
@@ -527,8 +527,8 @@
       "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
       "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
       "published_at": "2026-12-22T07:54:09Z",
-      "views": 48,
-      "likes": 0,
+      "views": 56,
+      "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
