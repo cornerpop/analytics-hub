@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:43:18.928490+00:00",
+  "generated_at": "2026-12-23T21:51:33.510636+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -101,7 +101,7 @@
       "totals": {
         "followers": 31,
         "views": 21192,
-        "likes": 97,
+        "likes": 100,
         "comments": 2
       },
       "accounts": [
@@ -115,7 +115,7 @@
           "metrics": {
             "followers": 31,
             "views": 21192,
-            "likes": 97,
+            "likes": 100,
             "comments": 2,
             "posts_count": 26
           }
@@ -156,21 +156,17 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 7,
-        "today_views": 7,
-        "users_7d": 36,
-        "views_7d": 47,
+        "today_users": 0,
+        "today_views": 0,
+        "users_7d": 38,
+        "views_7d": 49,
         "delta_7d_pct": 100.0,
         "active_users_30d": 113,
-        "pageviews_30d": 162,
-        "sessions_30d": 137,
-        "engagement_rate": 16.8,
+        "pageviews_30d": 161,
+        "sessions_30d": 136,
+        "engagement_rate": 16.2,
         "avg_session_sec": 64,
         "daily_7d": [
-          {
-            "date": "20261217",
-            "users": 2
-          },
           {
             "date": "20261218",
             "users": 4
@@ -193,7 +189,7 @@
           },
           {
             "date": "20261223",
-            "users": 7
+            "users": 9
           }
         ],
         "top_pages": [
@@ -217,7 +213,7 @@
           },
           {
             "source": "Organic Search",
-            "sessions": 20
+            "sessions": 19
           },
           {
             "source": "Referral",
@@ -279,7 +275,7 @@
       "url": "https://www.youtube.com/watch?v=YoRuEVmd9oQ",
       "thumbnail": "https://i.ytimg.com/vi/YoRuEVmd9oQ/mqdefault.jpg",
       "published_at": "2026-12-14T11:00:29Z",
-      "views": 1877,
+      "views": 1878,
       "likes": 26,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -349,7 +345,7 @@
       "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
       "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
       "published_at": "2026-12-21T16:49:31Z",
-      "views": 963,
+      "views": 965,
       "likes": 10,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -405,7 +401,7 @@
       "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
       "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
       "published_at": "2026-12-22T07:54:09Z",
-      "views": 280,
+      "views": 311,
       "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
@@ -414,12 +410,26 @@
       "platform": "youtube"
     },
     {
+      "id": "07i5HOC7UNI",
+      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
+      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
+      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
+      "published_at": "2026-12-23T14:03:23Z",
+      "views": 306,
+      "likes": 3,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
       "id": "iG0nc3Mgu2s",
       "title": "Cogito sordu: Konfor alanından hiç çıkmayan insana ne olur? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=iG0nc3Mgu2s",
       "thumbnail": "https://i.ytimg.com/vi/iG0nc3Mgu2s/mqdefault.jpg",
       "published_at": "2026-12-14T11:53:03Z",
-      "views": 272,
+      "views": 273,
       "likes": 2,
       "comments": 0,
       "brand_id": "cogito",
@@ -439,20 +449,6 @@
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "07i5HOC7UNI",
-      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
-      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
-      "published_at": "2026-12-23T14:03:23Z",
-      "views": 192,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
@@ -512,31 +508,31 @@
       "platform": "youtube"
     },
     {
-      "id": "OHrL-N83Fqc",
-      "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
-      "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
-      "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
-      "published_at": "2026-12-22T14:22:26Z",
-      "views": 67,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "8ClZSlDBoco",
       "title": "Cogito sordu: Herkesin aynı düşündüğü bir dünyada ne eksilir? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=8ClZSlDBoco",
       "thumbnail": "https://i.ytimg.com/vi/8ClZSlDBoco/mqdefault.jpg",
       "published_at": "2026-12-23T07:54:20Z",
-      "views": 64,
+      "views": 104,
       "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
+      "platform": "youtube"
+    },
+    {
+      "id": "OHrL-N83Fqc",
+      "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
+      "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
+      "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
+      "published_at": "2026-12-22T14:22:26Z",
+      "views": 89,
+      "likes": 2,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
