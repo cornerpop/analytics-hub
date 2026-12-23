@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:44:50.349686+00:00",
+  "generated_at": "2026-12-23T04:47:42.706041+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -100,7 +100,7 @@
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
         "followers": 31,
-        "views": 21097,
+        "views": 20510,
         "likes": 96,
         "comments": 2
       },
@@ -114,7 +114,7 @@
           "message": "",
           "metrics": {
             "followers": 31,
-            "views": 21097,
+            "views": 20510,
             "likes": 96,
             "comments": 2,
             "posts_count": 25
@@ -545,7 +545,7 @@
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
       "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
       "published_at": "2026-12-22T14:22:26Z",
-      "views": 26,
+      "views": 31,
       "likes": 1,
       "comments": 0,
       "brand_id": "3_rivals",
