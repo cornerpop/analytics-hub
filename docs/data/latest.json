@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:44:19.235538+00:00",
+  "generated_at": "2026-12-23T06:54:21.410256+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -60,7 +60,7 @@
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
         "followers": 1,
-        "views": 4100,
+        "views": 3928,
         "likes": 8,
         "comments": 0
       },
@@ -74,7 +74,7 @@
           "message": "",
           "metrics": {
             "followers": 1,
-            "views": 4100,
+            "views": 3928,
             "likes": 8,
             "comments": 0,
             "posts_count": 19
@@ -164,7 +164,7 @@
         "active_users_30d": 110,
         "pageviews_30d": 159,
         "sessions_30d": 134,
-        "engagement_rate": 16.4,
+        "engagement_rate": 17.2,
         "avg_session_sec": 65,
         "daily_7d": [
           {
@@ -419,7 +419,7 @@
       "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
       "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
       "published_at": "2026-12-22T07:54:09Z",
-      "views": 255,
+      "views": 256,
       "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
@@ -545,7 +545,7 @@
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
       "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
       "published_at": "2026-12-22T14:22:26Z",
-      "views": 31,
+      "views": 35,
       "likes": 1,
       "comments": 0,
       "brand_id": "3_rivals",
