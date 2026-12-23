@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:43:18.399021+00:00",
+  "generated_at": "2026-12-23T16:43:18.928490+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -60,7 +60,7 @@
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
         "followers": 1,
-        "views": 4100,
+        "views": 4176,
         "likes": 8,
         "comments": 0
       },
@@ -74,7 +74,7 @@
           "message": "",
           "metrics": {
             "followers": 1,
-            "views": 4100,
+            "views": 4176,
             "likes": 8,
             "comments": 0,
             "posts_count": 20
@@ -101,7 +101,7 @@
       "totals": {
         "followers": 31,
         "views": 21192,
-        "likes": 96,
+        "likes": 97,
         "comments": 2
       },
       "accounts": [
@@ -115,7 +115,7 @@
           "metrics": {
             "followers": 31,
             "views": 21192,
-            "likes": 96,
+            "likes": 97,
             "comments": 2,
             "posts_count": 26
           }
@@ -156,15 +156,15 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 6,
-        "today_views": 6,
-        "users_7d": 35,
-        "views_7d": 46,
+        "today_users": 7,
+        "today_views": 7,
+        "users_7d": 36,
+        "views_7d": 47,
         "delta_7d_pct": 100.0,
-        "active_users_30d": 112,
-        "pageviews_30d": 161,
-        "sessions_30d": 136,
-        "engagement_rate": 16.9,
+        "active_users_30d": 113,
+        "pageviews_30d": 162,
+        "sessions_30d": 137,
+        "engagement_rate": 16.8,
         "avg_session_sec": 64,
         "daily_7d": [
           {
@@ -193,13 +193,13 @@
           },
           {
             "date": "20261223",
-            "users": 6
+            "users": 7
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 108
+            "views": 109
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -213,7 +213,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 101
+            "sessions": 102
           },
           {
             "source": "Organic Search",
@@ -405,7 +405,7 @@
       "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
       "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
       "published_at": "2026-12-22T07:54:09Z",
-      "views": 274,
+      "views": 280,
       "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
@@ -442,6 +442,20 @@
       "platform": "youtube"
     },
     {
+      "id": "07i5HOC7UNI",
+      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
+      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
+      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
+      "published_at": "2026-12-23T14:03:23Z",
+      "views": 192,
+      "likes": 1,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
       "id": "ZM_0KH4Os98",
       "title": "Cogito sordu: İnsan en çok kendini mi, başkalarını mı kandırır? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=ZM_0KH4Os98",
@@ -467,20 +481,6 @@
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "07i5HOC7UNI",
-      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
-      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
-      "published_at": "2026-12-23T14:03:23Z",
-      "views": 140,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
@@ -517,12 +517,26 @@
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
       "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
       "published_at": "2026-12-22T14:22:26Z",
-      "views": 73,
+      "views": 67,
       "likes": 1,
       "comments": 0,
       "brand_id": "3_rivals",
       "brand_name": "3 Rivals",
       "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
+      "id": "8ClZSlDBoco",
+      "title": "Cogito sordu: Herkesin aynı düşündüğü bir dünyada ne eksilir? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=8ClZSlDBoco",
+      "thumbnail": "https://i.ytimg.com/vi/8ClZSlDBoco/mqdefault.jpg",
+      "published_at": "2026-12-23T07:54:20Z",
+      "views": 64,
+      "likes": 0,
+      "comments": 0,
+      "brand_id": "cogito",
+      "brand_name": "Cogito",
+      "brand_color": "#6c8cff",
       "platform": "youtube"
     },
     {
@@ -533,20 +547,6 @@
       "published_at": "2026-12-21T08:06:02Z",
       "views": 64,
       "likes": 1,
-      "comments": 0,
-      "brand_id": "cogito",
-      "brand_name": "Cogito",
-      "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "8ClZSlDBoco",
-      "title": "Cogito sordu: Herkesin aynı düşündüğü bir dünyada ne eksilir? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=8ClZSlDBoco",
-      "thumbnail": "https://i.ytimg.com/vi/8ClZSlDBoco/mqdefault.jpg",
-      "published_at": "2026-12-23T07:54:20Z",
-      "views": 61,
-      "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
