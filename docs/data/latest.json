@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:48:59.957419+00:00",
+  "generated_at": "2026-12-23T01:55:21.641579+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -99,26 +99,20 @@
       "emoji": "🚦",
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
-        "followers": 31,
-        "views": 20510,
-        "likes": 95,
-        "comments": 2
+        "followers": 0,
+        "views": 0,
+        "likes": 0,
+        "comments": 0
       },
       "accounts": [
         {
           "platform": "youtube",
           "label": "3 Rivals YouTube",
-          "profile_name": "3 Rivals",
-          "profile_url": "https://www.youtube.com/channel/UCqdhhs7ULwXiQOZOasLB6NQ",
-          "status": "ok",
-          "message": "",
-          "metrics": {
-            "followers": 31,
-            "views": 20510,
-            "likes": 95,
-            "comments": 2,
-            "posts_count": 25
-          }
+          "profile_name": "3 Rivals YouTube",
+          "profile_url": "",
+          "status": "error",
+          "message": "HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=20)",
+          "metrics": {}
         },
         {
           "platform": "instagram",
@@ -274,90 +268,6 @@
   ],
   "recent_posts": [
     {
-      "id": "YoRuEVmd9oQ",
-      "title": "Haaland vs Van de Ven vs Mbappé — Who Is Faster? ⚽⚡ #football",
-      "url": "https://www.youtube.com/watch?v=YoRuEVmd9oQ",
-      "thumbnail": "https://i.ytimg.com/vi/YoRuEVmd9oQ/mqdefault.jpg",
-      "published_at": "2026-12-14T11:00:29Z",
-      "views": 1877,
-      "likes": 26,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "9Ytsh3OEhWY",
-      "title": "Pelé vs Messi vs C. Ronaldo — More Career Goals? ⚽🔥 #shorts",
-      "url": "https://www.youtube.com/watch?v=9Ytsh3OEhWY",
-      "thumbnail": "https://i.ytimg.com/vi/9Ytsh3OEhWY/mqdefault.jpg",
-      "published_at": "2026-12-15T16:56:36Z",
-      "views": 1644,
-      "likes": 12,
-      "comments": 1,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "V4cqXKfEk5Y",
-      "title": "Coutinho vs Mbappé vs Neymar Jr — Pricier Transfer? 💰⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=V4cqXKfEk5Y",
-      "thumbnail": "https://i.ytimg.com/vi/V4cqXKfEk5Y/mqdefault.jpg",
-      "published_at": "2026-12-19T13:44:45Z",
-      "views": 1487,
-      "likes": 6,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "CVTQjpq_VH8",
-      "title": "C. Ronaldo vs En-Nesyri vs Ibrahimović — Higher Jump? 🚀⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=CVTQjpq_VH8",
-      "thumbnail": "https://i.ytimg.com/vi/CVTQjpq_VH8/mqdefault.jpg",
-      "published_at": "2026-12-17T14:00:36Z",
-      "views": 1292,
-      "likes": 11,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "HPjdyGhYa8w",
-      "title": "Grizzly Bear vs Silverback Gorilla vs African Elephant — Who Is Stronger? 🔥 #shorts",
-      "url": "https://www.youtube.com/watch?v=HPjdyGhYa8w",
-      "thumbnail": "https://i.ytimg.com/vi/HPjdyGhYa8w/mqdefault.jpg",
-      "published_at": "2026-12-18T13:57:03Z",
-      "views": 1203,
-      "likes": 18,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "GJ29emzvpB4",
-      "title": "Lewandowski vs C. Ronaldo vs Messi — More Hat-Tricks? 🎩⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
-      "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
-      "published_at": "2026-12-21T16:49:31Z",
-      "views": 912,
-      "likes": 9,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "S1kwtEAHhC0",
       "title": "Cogito sordu: İnsan neden bazen kendi düşüncelerini susturamaz? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=S1kwtEAHhC0",
@@ -369,34 +279,6 @@
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "SKxTk8QRygI",
-      "title": "Rungrado vs Wembley vs Camp Nou — Bigger Stadium? 🎯 #shorts",
-      "url": "https://www.youtube.com/watch?v=SKxTk8QRygI",
-      "thumbnail": "https://i.ytimg.com/vi/SKxTk8QRygI/mqdefault.jpg",
-      "published_at": "2026-12-20T13:57:16Z",
-      "views": 654,
-      "likes": 5,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
-      "id": "u_twGFtP2TA",
-      "title": "Usain Bolt vs Hippo vs Grizzly Bear — Faster Runner? 🎯 #shorts",
-      "url": "https://www.youtube.com/watch?v=u_twGFtP2TA",
-      "thumbnail": "https://i.ytimg.com/vi/u_twGFtP2TA/mqdefault.jpg",
-      "published_at": "2026-12-16T13:59:30Z",
-      "views": 462,
-      "likes": 7,
-      "comments": 1,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
@@ -414,13 +296,13 @@
       "platform": "youtube"
     },
     {
-      "id": "x1Zm6wuUkoc",
-      "title": "Cogito sordu: Hiç hata yapmayan bir insan gerçekten öğrenir mi? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=x1Zm6wuUkoc",
-      "thumbnail": "https://i.ytimg.com/vi/x1Zm6wuUkoc/mqdefault.jpg",
-      "published_at": "2026-12-20T07:40:40Z",
-      "views": 245,
-      "likes": 0,
+      "id": "Xr03WCSw5yM",
+      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
+      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
+      "published_at": "2026-12-22T07:54:09Z",
+      "views": 249,
+      "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
@@ -428,13 +310,13 @@
       "platform": "youtube"
     },
     {
-      "id": "Xr03WCSw5yM",
-      "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
-      "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
-      "published_at": "2026-12-22T07:54:09Z",
-      "views": 228,
-      "likes": 1,
+      "id": "x1Zm6wuUkoc",
+      "title": "Cogito sordu: Hiç hata yapmayan bir insan gerçekten öğrenir mi? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=x1Zm6wuUkoc",
+      "thumbnail": "https://i.ytimg.com/vi/x1Zm6wuUkoc/mqdefault.jpg",
+      "published_at": "2026-12-20T07:40:40Z",
+      "views": 245,
+      "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
       "brand_name": "Cogito",
@@ -484,20 +366,6 @@
       "platform": "youtube"
     },
     {
-      "id": "GdbFIM4OwWs",
-      "title": "Espresso vs Filter Coffee vs Energy Drink — More Caffeine? 🏆  #comparison",
-      "url": "https://www.youtube.com/watch?v=GdbFIM4OwWs",
-      "thumbnail": "https://i.ytimg.com/vi/GdbFIM4OwWs/mqdefault.jpg",
-      "published_at": "2026-12-12T08:45:29Z",
-      "views": 150,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "RvuLQXqgmH0",
       "title": "Cogito sordu: Evrende yalnız mıyız, yoksa henüz duyamıyor muyuz? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=RvuLQXqgmH0",
@@ -537,20 +405,6 @@
       "brand_id": "cogito",
       "brand_name": "Cogito",
       "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "OHrL-N83Fqc",
-      "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
-      "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
-      "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
-      "published_at": "2026-12-22T14:22:26Z",
-      "views": 24,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
       "platform": "youtube"
     },
     {
