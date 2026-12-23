@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:54:21.410256+00:00",
+  "generated_at": "2026-12-23T07:59:41.876622+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -60,7 +60,7 @@
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
         "followers": 1,
-        "views": 3928,
+        "views": 4100,
         "likes": 8,
         "comments": 0
       },
@@ -74,10 +74,10 @@
           "message": "",
           "metrics": {
             "followers": 1,
-            "views": 3928,
+            "views": 4100,
             "likes": 8,
             "comments": 0,
-            "posts_count": 19
+            "posts_count": 20
           }
         },
         {
@@ -101,7 +101,7 @@
       "totals": {
         "followers": 31,
         "views": 21097,
-        "likes": 96,
+        "likes": 97,
         "comments": 2
       },
       "accounts": [
@@ -115,7 +115,7 @@
           "metrics": {
             "followers": 31,
             "views": 21097,
-            "likes": 96,
+            "likes": 97,
             "comments": 2,
             "posts_count": 25
           }
@@ -349,8 +349,8 @@
       "url": "https://www.youtube.com/watch?v=GJ29emzvpB4",
       "thumbnail": "https://i.ytimg.com/vi/GJ29emzvpB4/mqdefault.jpg",
       "published_at": "2026-12-21T16:49:31Z",
-      "views": 914,
-      "likes": 9,
+      "views": 915,
+      "likes": 10,
       "comments": 0,
       "brand_id": "3_rivals",
       "brand_name": "3 Rivals",
@@ -434,20 +434,6 @@
       "thumbnail": "https://i.ytimg.com/vi/x1Zm6wuUkoc/mqdefault.jpg",
       "published_at": "2026-12-20T07:40:40Z",
       "views": 245,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "cogito",
-      "brand_name": "Cogito",
-      "brand_color": "#6c8cff",
-      "platform": "youtube"
-    },
-    {
-      "id": "fFGBwYevDOY",
-      "title": "Cogito sordu: Sessizlik bazen neden sözlerden daha güçlüdür? 🐾 #shorts",
-      "url": "https://www.youtube.com/watch?v=fFGBwYevDOY",
-      "thumbnail": "https://i.ytimg.com/vi/fFGBwYevDOY/mqdefault.jpg",
-      "published_at": "2026-12-09T08:47:27Z",
-      "views": 203,
       "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
@@ -691,6 +677,20 @@
       "brand_id": "corner_pop",
       "brand_name": "Corner Pop",
       "brand_color": "#ff5c7c",
+      "platform": "youtube"
+    },
+    {
+      "id": "8ClZSlDBoco",
+      "title": "Cogito sordu: Herkesin aynı düşündüğü bir dünyada ne eksilir? 🐾 #shorts",
+      "url": "https://www.youtube.com/watch?v=8ClZSlDBoco",
+      "thumbnail": "https://i.ytimg.com/vi/8ClZSlDBoco/mqdefault.jpg",
+      "published_at": "2026-12-23T07:54:20Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "brand_id": "cogito",
+      "brand_name": "Cogito",
+      "brand_color": "#6c8cff",
       "platform": "youtube"
     }
   ]
