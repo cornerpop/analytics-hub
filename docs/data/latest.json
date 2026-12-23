@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:44:43.594571+00:00",
+  "generated_at": "2026-12-23T03:44:50.349686+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -100,7 +100,7 @@
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
         "followers": 31,
-        "views": 20510,
+        "views": 21097,
         "likes": 96,
         "comments": 2
       },
@@ -114,7 +114,7 @@
           "message": "",
           "metrics": {
             "followers": 31,
-            "views": 20510,
+            "views": 21097,
             "likes": 96,
             "comments": 2,
             "posts_count": 25
@@ -156,15 +156,15 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 2,
-        "today_views": 2,
-        "users_7d": 31,
-        "views_7d": 42,
+        "today_users": 3,
+        "today_views": 3,
+        "users_7d": 32,
+        "views_7d": 43,
         "delta_7d_pct": 100.0,
-        "active_users_30d": 108,
-        "pageviews_30d": 157,
-        "sessions_30d": 132,
-        "engagement_rate": 16.7,
+        "active_users_30d": 109,
+        "pageviews_30d": 158,
+        "sessions_30d": 133,
+        "engagement_rate": 16.5,
         "avg_session_sec": 66,
         "daily_7d": [
           {
@@ -193,13 +193,13 @@
           },
           {
             "date": "20261223",
-            "users": 2
+            "users": 3
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 104
+            "views": 105
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -213,7 +213,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 97
+            "sessions": 98
           },
           {
             "source": "Organic Search",
