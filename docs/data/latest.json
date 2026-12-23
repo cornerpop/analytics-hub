@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:54:36.950093+00:00",
+  "generated_at": "2026-12-23T14:46:54.105814+00:00",
   "date": "2026-12-23",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -30,7 +30,7 @@
             "views": 70,
             "likes": 0,
             "comments": 0,
-            "posts_count": 29
+            "posts_count": 30
           }
         },
         {
@@ -100,8 +100,8 @@
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
         "followers": 31,
-        "views": 21097,
-        "likes": 97,
+        "views": 21192,
+        "likes": 96,
         "comments": 2
       },
       "accounts": [
@@ -114,10 +114,10 @@
           "message": "",
           "metrics": {
             "followers": 31,
-            "views": 21097,
-            "likes": 97,
+            "views": 21192,
+            "likes": 96,
             "comments": 2,
-            "posts_count": 25
+            "posts_count": 26
           }
         },
         {
@@ -156,15 +156,15 @@
       "status": "ok",
       "message": "",
       "metrics": {
-        "today_users": 4,
-        "today_views": 4,
-        "users_7d": 33,
-        "views_7d": 44,
+        "today_users": 5,
+        "today_views": 5,
+        "users_7d": 34,
+        "views_7d": 45,
         "delta_7d_pct": 100.0,
-        "active_users_30d": 110,
-        "pageviews_30d": 159,
-        "sessions_30d": 134,
-        "engagement_rate": 17.2,
+        "active_users_30d": 111,
+        "pageviews_30d": 160,
+        "sessions_30d": 135,
+        "engagement_rate": 17.0,
         "avg_session_sec": 65,
         "daily_7d": [
           {
@@ -193,13 +193,13 @@
           },
           {
             "date": "20261223",
-            "users": 4
+            "users": 5
           }
         ],
         "top_pages": [
           {
             "path": "/",
-            "views": 106
+            "views": 107
           },
           {
             "path": "/afis-tasarimi-nasil-yapilir/",
@@ -213,7 +213,7 @@
         "top_sources": [
           {
             "source": "Direct",
-            "sessions": 99
+            "sessions": 100
           },
           {
             "source": "Organic Search",
@@ -470,20 +470,6 @@
       "platform": "youtube"
     },
     {
-      "id": "GdbFIM4OwWs",
-      "title": "Espresso vs Filter Coffee vs Energy Drink — More Caffeine? 🏆  #comparison",
-      "url": "https://www.youtube.com/watch?v=GdbFIM4OwWs",
-      "thumbnail": "https://i.ytimg.com/vi/GdbFIM4OwWs/mqdefault.jpg",
-      "published_at": "2026-12-12T08:45:29Z",
-      "views": 150,
-      "likes": 1,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "RvuLQXqgmH0",
       "title": "Cogito sordu: Evrende yalnız mıyız, yoksa henüz duyamıyor muyuz? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=RvuLQXqgmH0",
@@ -526,6 +512,20 @@
       "platform": "youtube"
     },
     {
+      "id": "07i5HOC7UNI",
+      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
+      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
+      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
+      "published_at": "2026-12-23T14:03:23Z",
+      "views": 64,
+      "likes": 0,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
       "id": "OHrL-N83Fqc",
       "title": "Queen Victoria vs Louis XIV vs Elizabeth II — Longest Reign? 👑🚦 #shorts",
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
@@ -545,7 +545,7 @@
       "url": "https://www.youtube.com/watch?v=8ClZSlDBoco",
       "thumbnail": "https://i.ytimg.com/vi/8ClZSlDBoco/mqdefault.jpg",
       "published_at": "2026-12-23T07:54:20Z",
-      "views": 29,
+      "views": 42,
       "likes": 0,
       "comments": 0,
       "brand_id": "cogito",
@@ -560,6 +560,20 @@
       "thumbnail": "https://i.ytimg.com/vi/5qjajlmitp8/mqdefault.jpg",
       "published_at": "2026-12-13T14:31:28Z",
       "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "brand_id": "corner_pop",
+      "brand_name": "Corner Pop",
+      "brand_color": "#ff5c7c",
+      "platform": "youtube"
+    },
+    {
+      "id": "v-Ezfb39ciI",
+      "title": "Corner Pop: Toys 🎯 Sort the toys! #shorts",
+      "url": "https://www.youtube.com/watch?v=v-Ezfb39ciI",
+      "thumbnail": "https://i.ytimg.com/vi/v-Ezfb39ciI/mqdefault.jpg",
+      "published_at": "2026-12-23T14:03:54Z",
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "brand_id": "corner_pop",
@@ -671,20 +685,6 @@
       "url": "https://www.youtube.com/watch?v=zPKpooxodoE",
       "thumbnail": "https://i.ytimg.com/vi/zPKpooxodoE/mqdefault.jpg",
       "published_at": "2026-12-11T14:55:07Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "brand_id": "corner_pop",
-      "brand_name": "Corner Pop",
-      "brand_color": "#ff5c7c",
-      "platform": "youtube"
-    },
-    {
-      "id": "mIObZ913et4",
-      "title": "Corner Pop: Recycling 🎯 Which bin does it go in? #shorts",
-      "url": "https://www.youtube.com/watch?v=mIObZ913et4",
-      "thumbnail": "https://i.ytimg.com/vi/mIObZ913et4/mqdefault.jpg",
-      "published_at": "2026-12-10T14:59:24Z",
       "views": 0,
       "likes": 0,
       "comments": 0,
