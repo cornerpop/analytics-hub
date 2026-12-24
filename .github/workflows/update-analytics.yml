@@ -1,9 +1,9 @@
 name: Update Analytics Hub
 
 on:
-  schedule:
-    # Her saat başı otomatik güncelleme
-    - cron: "0 * * * *"
+  # Otomatik saatlik güncelleme kullanıcı isteğiyle durduruldu (manuel tetikleme aktif)
+  # schedule:
+  #   - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
