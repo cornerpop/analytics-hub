@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:18:58.789954+00:00",
+  "generated_at": "2026-12-24T09:58:04.402523+00:00",
   "date": "2026-12-24",
   "mode": "live",
   "hub_name": "Analytics Hub",
@@ -60,7 +60,7 @@
       "description": "Felsefe, düşünce ve kısa bilgi içerikleri",
       "totals": {
         "followers": 1,
-        "views": 4176,
+        "views": 4310,
         "likes": 8,
         "comments": 0
       },
@@ -74,7 +74,7 @@
           "message": "",
           "metrics": {
             "followers": 1,
-            "views": 4176,
+            "views": 4310,
             "likes": 8,
             "comments": 0,
             "posts_count": 20
@@ -100,7 +100,7 @@
       "description": "3'lü karşılaştırma ve rekabet Shorts serisi",
       "totals": {
         "followers": 31,
-        "views": 21192,
+        "views": 21673,
         "likes": 99,
         "comments": 2
       },
@@ -114,7 +114,7 @@
           "message": "",
           "metrics": {
             "followers": 31,
-            "views": 21192,
+            "views": 21673,
             "likes": 99,
             "comments": 2,
             "posts_count": 26
@@ -335,7 +335,7 @@
       "url": "https://www.youtube.com/watch?v=HPjdyGhYa8w",
       "thumbnail": "https://i.ytimg.com/vi/HPjdyGhYa8w/mqdefault.jpg",
       "published_at": "2026-12-18T13:57:03Z",
-      "views": 1203,
+      "views": 1204,
       "likes": 18,
       "comments": 0,
       "brand_id": "3_rivals",
@@ -386,6 +386,20 @@
       "platform": "youtube"
     },
     {
+      "id": "07i5HOC7UNI",
+      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
+      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
+      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
+      "published_at": "2026-12-23T14:03:23Z",
+      "views": 544,
+      "likes": 2,
+      "comments": 0,
+      "brand_id": "3_rivals",
+      "brand_name": "3 Rivals",
+      "brand_color": "#22c55e",
+      "platform": "youtube"
+    },
+    {
       "id": "u_twGFtP2TA",
       "title": "Usain Bolt vs Hippo vs Grizzly Bear — Faster Runner? 🎯 #shorts",
       "url": "https://www.youtube.com/watch?v=u_twGFtP2TA",
@@ -400,26 +414,12 @@
       "platform": "youtube"
     },
     {
-      "id": "07i5HOC7UNI",
-      "title": "Roberto Carlos vs Ronny Heberson vs Ibrahimović — Fastest Shot? 💥⚽ #shorts",
-      "url": "https://www.youtube.com/watch?v=07i5HOC7UNI",
-      "thumbnail": "https://i.ytimg.com/vi/07i5HOC7UNI/mqdefault.jpg",
-      "published_at": "2026-12-23T14:03:23Z",
-      "views": 429,
-      "likes": 2,
-      "comments": 0,
-      "brand_id": "3_rivals",
-      "brand_name": "3 Rivals",
-      "brand_color": "#22c55e",
-      "platform": "youtube"
-    },
-    {
       "id": "Xr03WCSw5yM",
       "title": "Cogito sordu: Güçlü olmak hiç kırılmamak mı, yoksa yeniden kalkmak mı? 🐾 #shorts",
       "url": "https://www.youtube.com/watch?v=Xr03WCSw5yM",
       "thumbnail": "https://i.ytimg.com/vi/Xr03WCSw5yM/mqdefault.jpg",
       "published_at": "2026-12-22T07:54:09Z",
-      "views": 341,
+      "views": 350,
       "likes": 1,
       "comments": 0,
       "brand_id": "cogito",
@@ -531,7 +531,7 @@
       "url": "https://www.youtube.com/watch?v=OHrL-N83Fqc",
       "thumbnail": "https://i.ytimg.com/vi/OHrL-N83Fqc/mqdefault.jpg",
       "published_at": "2026-12-22T14:22:26Z",
-      "views": 90,
+      "views": 98,
       "likes": 2,
       "comments": 0,
       "brand_id": "3_rivals",
